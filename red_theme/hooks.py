@@ -283,6 +283,6 @@ app_include_css = [
     "/assets/red_theme/css/enterprise.css?v=20261103-1",
 ]
 
-web_include_css = ["/assets/red_theme/css/login.css?v=20261103-1"]
+web_include_css = ["/assets/red_theme/css/login.css?v=20261103-2"]
 
 fixtures = [{"doctype": "Translation", "filters": [["language", "=", "ar"]]}]
