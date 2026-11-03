@@ -32,7 +32,6 @@ app_license = "gpl-3.0"
 
 # Includes in <head>
 # ------------------
-
 # include js, css files in header of desk.html
 # app_include_css = "/assets/red_theme/css/red_theme.css"
 # app_include_js = "/assets/red_theme/js/red_theme.js"
@@ -277,3 +276,13 @@ app_license = "gpl-3.0"
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 
+app_include_js = "/assets/red_theme/js/dock_labels.js?v=20261026-4"
+app_include_css = [
+    "/assets/red_theme/css/cairo.css?v=20261026-2",
+    "/assets/red_theme/css/dock_labels.css?v=20261026-3",
+    "/assets/red_theme/css/enterprise.css?v=20261103-1",
+]
+
+web_include_css = ["/assets/red_theme/css/login.css?v=20261103-1"]
+
+fixtures = [{"doctype": "Translation", "filters": [["language", "=", "ar"]]}]

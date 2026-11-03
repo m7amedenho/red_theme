@@ -1,0 +1,547 @@
+/* Desk surfaces follow Frappe's light and dark theme tokens. */
+:root {
+    --red-theme-stroke: var(--outline-gray-2, var(--border-color));
+    --red-theme-stroke-hover: var(--outline-gray-3, var(--border-color));
+    --red-theme-focus: var(--red-theme-brand, #e63946);
+    --red-theme-button-stroke: var(--outline-gray-3, var(--border-color));
+    --red-theme-button-stroke-hover: var(--outline-gray-4, var(--border-color));
+    --input-height: 30px;
+    --radius-1: 2px;
+    --radius-2: 3px;
+    --radius-3: 3px;
+    --radius-4: 4px;
+    --radius-5: 4px;
+    --radius-6: 4px;
+    --radius-7: 4px;
+    --radius-8: 4px;
+    --radius-sm: 2px;
+    --radius: 3px;
+    --radius-md: 4px;
+    --radius-lg: 4px;
+    --radius-xl: 4px;
+    --radius-2xl: 4px;
+}
+
+/* Form controls: a visible edge, consistent geometry, and a clear focus state. */
+body .frappe-control .form-control:not(.ace_editor),
+body .frappe-control .table-multiselect.form-control,
+body .frappe-control .like-disabled-input,
+body .filter-field .form-control,
+body .form-control:not(.ace_editor) {
+    border: 1px solid var(--red-theme-stroke-hover);
+    border-radius: 3px;
+    box-shadow: none;
+}
+
+body .frappe-control .form-control:not(.ace_editor):hover:not(:disabled):not([readonly]),
+body .filter-field .form-control:hover:not(:disabled),
+body .form-control:not(.ace_editor):hover:not(:disabled):not([readonly]) {
+    border-color: var(--red-theme-stroke-hover);
+}
+
+body .frappe-control .form-control:not(.ace_editor):focus,
+body .frappe-control .form-control:not(.ace_editor):focus-visible,
+body .filter-field .form-control:focus,
+body .form-control:not(.ace_editor):focus {
+    border-color: var(--red-theme-focus);
+    box-shadow: 0 0 0 2px color-mix(in srgb, var(--red-theme-focus) 12%, transparent);
+    outline: 0;
+}
+
+body .frappe-control.has-error .form-control,
+body .frappe-control .form-control.invalid {
+    border-color: var(--error-border, var(--error-color));
+}
+
+body .frappe-control.has-error .form-control:focus,
+body .frappe-control .form-control.invalid:focus {
+    border-color: var(--error-border, var(--error-color));
+    box-shadow: 0 0 0 2px var(--error-bg);
+}
+
+body .form-control:disabled,
+body .form-control[readonly],
+body .frappe-control .like-disabled-input {
+    border-color: var(--red-theme-stroke-hover);
+}
+
+body textarea.form-control {
+    height: auto;
+    min-height: var(--input-height);
+}
+
+/* Keep the same dimensions as core buttons; add only a restrained edge. */
+body .btn:not(.btn-reset) {
+    border: 1px solid var(--red-theme-button-stroke);
+    border-radius: 3px;
+    box-shadow: none;
+}
+
+/* Frappe 16.5 page actions use Espresso buttons, including the black primary action. */
+body .es-button {
+    border: 1px solid var(--red-theme-button-stroke);
+    border-radius: 3px;
+    box-shadow: none;
+}
+
+@media (hover: hover) {
+    body .es-button:hover:not(:disabled):not([aria-invalid="true"]) {
+        border-color: var(--red-theme-button-stroke-hover);
+    }
+}
+
+body .es-button[data-theme="red"] {
+    border-color: var(--bt-border);
+}
+
+@media (hover: hover) {
+    body .es-button[data-theme="red"]:hover:not(:disabled) {
+        border-color: var(--bt-border-hover);
+    }
+}
+
+body .es-button:focus-visible {
+    outline: 2px solid var(--red-theme-focus);
+    outline-offset: 2px;
+}
+
+body .btn.btn-primary {
+    border-color: var(--btn-primary);
+}
+
+body .btn.btn-danger {
+    border-color: var(--danger);
+}
+
+body .btn.btn-ghost,
+body .btn.btn-link {
+    border-color: transparent;
+}
+
+body .btn:not(.btn-reset):focus-visible {
+    outline: 2px solid var(--red-theme-focus);
+    outline-offset: 2px;
+}
+
+/* Navigation remains quiet, with one consistent edge between surfaces. */
+body .body-sidebar,
+body.dock-pinned .dock {
+    border-color: var(--red-theme-stroke);
+}
+
+body .dock {
+    border: 1px solid var(--red-theme-stroke);
+    border-radius: 4px;
+    box-shadow: var(--shadow-lg);
+}
+
+body .dock .dock-item {
+    border-radius: 4px;
+}
+
+/* Cairo across the Desk, including controls and portaled menus. */
+html,
+html body {
+    --font-stack: "Cairo", "Inter", sans-serif;
+    font-family: var(--font-stack);
+}
+
+/* The page title and action bar uses the same quiet surface as the desk shell. */
+body .page-head {
+    background: var(--surface-gray-1);
+    border-bottom-color: var(--outline-gray-2);
+}
+
+/* The document is the white work surface; the activity area sits on soft gray. */
+html:not([data-theme="dark"]) body[data-route^="Form"] .layout-main-section-wrapper,
+html:not([data-theme="dark"]) body[data-route^="Form"] .layout-main-section,
+html:not([data-theme="dark"]) body[data-route^="Form"] .form-footer {
+    background-color: var(--surface-gray-1);
+}
+
+html:not([data-theme="dark"]) body[data-route^="Form"] .std-form-layout > .form-layout > .form-page,
+html:not([data-theme="dark"]) body[data-route^="Form"] .form-tabs-list,
+html:not([data-theme="dark"]) body[data-route^="Form"] .form-tabs-list .nav-link,
+html:not([data-theme="dark"]) body[data-route^="Form"] .form-section,
+html:not([data-theme="dark"]) body[data-route^="Form"] .form-dashboard-section {
+    background-color: var(--surface-base);
+}
+
+/* Inputs in a document stay white, so the fine border remains legible. */
+html:not([data-theme="dark"]) body[data-route^="Form"] .form-page .form-control,
+html:not([data-theme="dark"]) body[data-route^="Form"] .form-page .table-multiselect.form-control {
+    background-color: var(--surface-base);
+}
+
+/* Redtch navigation: graphite surfaces with one red accent. */
+html body {
+    --red-theme-brand: #e63946;
+    --red-theme-brand-hover: #c62828;
+    --red-theme-brand-pressed: #b71c1c;
+}
+
+html[data-theme="dark"] body {
+    --red-theme-brand: #ff4d5a;
+    --red-theme-brand-hover: #e63946;
+    --red-theme-brand-pressed: #c62828;
+}
+
+body .btn.btn-primary {
+    background-color: var(--red-theme-brand);
+    border-color: var(--red-theme-brand);
+    color: #fff;
+    --icon-fill-bg: var(--red-theme-brand);
+}
+
+@media (hover: hover) {
+    body .btn.btn-primary:hover:not(:disabled) {
+        background-color: var(--red-theme-brand-hover);
+        border-color: var(--red-theme-brand-hover);
+        color: #fff;
+    }
+}
+
+body .btn.btn-primary:active:not(:disabled) {
+    background-color: var(--red-theme-brand-pressed) !important;
+    border-color: var(--red-theme-brand-pressed);
+    color: #fff !important;
+}
+
+body .body-sidebar .standard-sidebar-item:has(.item-anchor:not(.section-break)):hover .item-anchor,
+body .body-sidebar .standard-sidebar-item.active-sidebar .item-anchor {
+    color: var(--red-theme-brand);
+    --icon-stroke: currentColor;
+}
+
+body .dock {
+    --dock-bg: #1c1d20;
+    --dock-ink: #c9cbd0;
+    --dock-ink-hover: #fff;
+    --dock-ink-active: #f16a62;
+    background: var(--dock-bg);
+    border-color: #37393e;
+    color: var(--dock-ink);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+body.dock-pinned .dock {
+    border-color: #37393e;
+    box-shadow: none;
+}
+
+body .dock .dock-logo {
+    border-bottom-color: #393b40;
+}
+
+body .dock .dock-logo .shell-header {
+    width: 42px;
+    height: 42px;
+    border-radius: 4px;
+}
+
+body .dock .dock-logo .shell-header:hover,
+body .dock .dock-logo .shell-header.hover,
+body .dock .dock-logo .shell-header:focus-visible {
+    background: transparent;
+}
+
+body .dock .dock-logo .shell-header:focus-visible {
+    outline: 2px solid #f16a62;
+    outline-offset: 2px;
+}
+
+body .dock .dock-logo .header-logo,
+body .dock .dock-logo .header-logo img {
+    display: block;
+    width: 30px;
+    height: 30px;
+}
+
+body .dock .dock-logo .header-logo img {
+    object-fit: contain;
+}
+
+body .dock .dock-item {
+    color: var(--dock-ink);
+    --icon-stroke: currentColor;
+}
+
+body .dock .dock-items .dock-item:hover,
+body .dock .dock-utilities .dock-item:hover {
+    background: #2d3035;
+    color: var(--dock-ink-hover);
+}
+
+body .dock .dock-items .dock-item.active {
+    background: #34272a;
+    color: var(--dock-ink-active);
+    box-shadow: none;
+}
+
+body .dock .dock-item:focus-visible {
+    outline-color: #f16a62;
+}
+
+/* The activity heading belongs to the document's quiet outer surface. */
+body .new-timeline .timeline-item.activity-title,
+body .new-timeline .timeline-item.activity-title .timeline-actions,
+body .new-timeline > .timeline-actions {
+    background-color: var(--surface-gray-1);
+}
+
+/* Keep the pinned user avatar on graphite through hover and menu states. */
+body .dock .dock-user-button:hover,
+body .dock .dock-user-button:focus-visible,
+body.dock-pinned .dock .dock-user-button.user-menu-active {
+    background: transparent;
+}
+
+/* Crisp, restrained navigation for both expanded and collapsed sidebars. */
+body .body-sidebar .sidebar-header.shell-header .header-title {
+    font-weight: 600;
+}
+
+body .body-sidebar .standard-sidebar-item.active-sidebar {
+    background: var(--surface-elevation-3);
+    box-shadow: inset 0 0 0 1px var(--outline-gray-2);
+}
+
+body .body-sidebar .standard-sidebar-item.active-sidebar::before {
+    content: "";
+    position: absolute;
+    inset-inline-start: 0;
+    top: 6px;
+    bottom: 6px;
+    width: 2px;
+    border-radius: 2px;
+    background: var(--red-theme-brand);
+}
+
+body .body-sidebar .standard-sidebar-item.active-sidebar .sidebar-item-label {
+    font-weight: 600;
+}
+
+body .body-sidebar .standard-sidebar-item:has(.item-anchor:not(.section-break)):hover:not(.active-sidebar) {
+    box-shadow: none;
+}
+
+body .body-sidebar .sidebar-user-button:focus-visible,
+body .body-sidebar .sidebar-header.shell-header:focus-visible,
+body .body-sidebar .standard-sidebar-item .item-anchor:focus-visible {
+    outline: 2px solid var(--red-theme-brand);
+    outline-offset: 2px;
+}
+
+/* Form tabs: a calm selected surface with a precise red edge. */
+body .form-tabs-list .form-tabs .nav-item .nav-link.active {
+    position: relative;
+    border-bottom-color: transparent;
+    background: var(--surface-gray-2);
+    color: var(--red-theme-brand);
+    font-weight: 600;
+}
+
+body .form-tabs-list .form-tabs .nav-item .nav-link.active::after {
+    content: "";
+    position: absolute;
+    inset-inline: 0;
+    bottom: 0;
+    height: 3px;
+    background: var(--red-theme-brand);
+}
+
+body .form-tabs-list .form-tabs .nav-item .nav-link.active:focus-visible {
+    outline: 2px solid var(--red-theme-brand);
+    outline-offset: 2px;
+}
+
+body .frappe-control .control-input-wrapper .form-control:not(.ace_editor):focus,
+body .frappe-control .control-input-wrapper .form-control:not(.ace_editor):focus-visible {
+    border-color: var(--red-theme-brand);
+    box-shadow: 0 0 0 2px color-mix(in srgb, var(--red-theme-brand) 13%, transparent);
+}
+
+body .frappe-control.has-error .control-input-wrapper .form-control:focus,
+body .frappe-control .control-input-wrapper .form-control.invalid:focus {
+    border-color: var(--error-border, var(--error-color));
+    box-shadow: 0 0 0 2px var(--error-bg);
+}
+
+/* Read-only values are visibly separate from editable white inputs. */
+body .frappe-control .like-disabled-input,
+body .frappe-control .form-control[readonly],
+body .frappe-control .form-control:disabled {
+    min-height: var(--input-height);
+    border-color: var(--red-theme-stroke-hover);
+    border-radius: 3px;
+    background: var(--surface-gray-2);
+    color: var(--ink-gray-7);
+    opacity: 1;
+}
+
+html[data-theme="dark"] body .frappe-control .like-disabled-input,
+html[data-theme="dark"] body .frappe-control .form-control[readonly],
+html[data-theme="dark"] body .frappe-control .form-control:disabled {
+    background: var(--surface-gray-3);
+}
+
+/* Clear primary action and restrained light secondary buttons. */
+body .es-button.primary-action[data-variant="solid"]:not(:disabled) {
+    background: linear-gradient(180deg, #c92f3b 0%, #a91f2d 100%);
+    border-color: #9b1c29;
+    color: #fff;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12), 0 1px 2px rgba(80, 12, 20, 0.18);
+}
+
+@media (hover: hover) {
+    body .es-button.primary-action[data-variant="solid"]:hover:not(:disabled) {
+        background: linear-gradient(180deg, #b92533 0%, #941b28 100%);
+        border-color: #861823;
+        color: #fff;
+    }
+}
+
+body .es-button.primary-action[data-variant="solid"]:active:not(:disabled) {
+    background: linear-gradient(180deg, #9e1e2b 0%, #811724 100%);
+    border-color: #74141f;
+    color: #fff;
+}
+
+html:not([data-theme="dark"]) body .es-button:is(:not([data-variant]), [data-variant="subtle"]):not(:disabled),
+html:not([data-theme="dark"]) body .btn:is(.btn-default, .btn-secondary):not(:disabled) {
+    background: linear-gradient(180deg, #fff 0%, #f8f9fa 100%);
+    border-color: var(--red-theme-button-stroke);
+    color: var(--ink-gray-8);
+}
+
+@media (hover: hover) {
+    html:not([data-theme="dark"]) body .es-button:is(:not([data-variant]), [data-variant="subtle"]):hover:not(:disabled),
+    html:not([data-theme="dark"]) body .btn:is(.btn-default, .btn-secondary):hover:not(:disabled) {
+        background: linear-gradient(180deg, #fff 0%, #f1f3f5 100%);
+        border-color: var(--red-theme-button-stroke-hover);
+    }
+}
+
+html[data-theme="dark"] body .es-button:is(:not([data-variant]), [data-variant="subtle"]):not(:disabled),
+html[data-theme="dark"] body .btn:is(.btn-default, .btn-secondary):not(:disabled) {
+    background: linear-gradient(180deg, var(--surface-gray-2), var(--surface-gray-1));
+    border-color: var(--red-theme-button-stroke);
+    color: var(--ink-gray-8);
+}
+
+@media (hover: hover) {
+    html[data-theme="dark"] body .es-button:is(:not([data-variant]), [data-variant="subtle"]):hover:not(:disabled),
+    html[data-theme="dark"] body .btn:is(.btn-default, .btn-secondary):hover:not(:disabled) {
+        background: linear-gradient(180deg, var(--surface-gray-3), var(--surface-gray-2));
+        border-color: var(--red-theme-button-stroke-hover);
+    }
+}
+
+
+/* List view field filters share the same geometry and edge as form controls. */
+body .list-page .filter-field .form-control,
+body .list-page .filter-field .input-group .form-control,
+body .list-page .filter-field .input-group .btn,
+body .list-page .filter-field .input-group .input-group-btn > .btn,
+body .list-page .filter-field .btn-group > .btn,
+body .list-page .filter-field .btn-default {
+    min-height: var(--input-height);
+    border: 1px solid var(--red-theme-stroke-hover);
+    border-radius: 3px;
+    background-color: var(--surface-gray-1);
+    color: var(--ink-gray-8);
+    box-shadow: none;
+}
+
+body .list-page .filter-field .form-control:focus,
+body .list-page .filter-field .input-group .form-control:focus,
+body .list-page .filter-field .input-group .btn:focus-visible,
+body .list-page .filter-field .btn-group > .btn:focus-visible {
+    border-color: var(--red-theme-brand);
+    box-shadow: 0 0 0 2px color-mix(in srgb, var(--red-theme-brand) 12%, transparent);
+    outline: 0;
+}
+
+html[data-theme="dark"] body .list-page .filter-field .form-control,
+html[data-theme="dark"] body .list-page .filter-field .input-group .btn,
+html[data-theme="dark"] body .list-page .filter-field .btn-default {
+    background-color: var(--surface-gray-2);
+    color: var(--ink-gray-8);
+}
+
+body .list-page .filter-selector .btn-group > .btn {
+    min-height: var(--input-height);
+    border: 1px solid var(--red-theme-stroke-hover);
+    border-radius: 3px;
+    background: var(--surface-gray-1);
+    box-shadow: none;
+}
+
+
+/* Search and notifications stay legible wherever Frappe places the utilities. */
+body .dock .dock-utilities .dock-item.navbar-modal-search-mobile,
+body .dock .dock-utilities .dock-item.sidebar-notification {
+    color: #aeb1b7;
+    border: 0;
+    border-radius: 0;
+    position: relative;
+    overflow: visible;
+    background: transparent;
+    --icon-stroke: currentColor;
+    --icon-fill: none;
+}
+
+body .dock .dock-utilities .dock-item.sidebar-notification .dock-item-dot:not(.hidden) {
+    position: absolute;
+    top: 2px;
+    inset-inline-end: 2px;
+    z-index: 3;
+    display: inline-flex !important;
+    min-width: 19px;
+    width: 19px;
+    height: 19px;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    border: 2px solid #1c1d20;
+    border-radius: 50% !important;
+    background: #e63946 !important;
+    color: #fff !important;
+    font-size: 10px;
+    font-weight: 700;
+    line-height: 1;
+    text-align: center;
+    box-shadow: 0 1px 4px rgb(0 0 0 / 32%);
+}
+
+body .dock .dock-utilities:not(:empty) {
+    border-bottom-color: #34363b;
+}
+
+body .dock .dock-utilities .dock-item.navbar-modal-search-mobile:hover,
+body .dock .dock-utilities .dock-item.sidebar-notification:hover,
+body .dock .dock-utilities .dock-item.navbar-modal-search-mobile:focus-visible,
+body .dock .dock-utilities .dock-item.sidebar-notification:focus-visible {
+    color: #d0d2d6;
+    border-color: transparent;
+    background: #292b30;
+}
+
+body .body-sidebar .standard-items-band .item-anchor.navbar-modal-search-mobile,
+body .body-sidebar .standard-items-band .item-anchor.sidebar-notification {
+    color: var(--ink-gray-8);
+    border-bottom-color: var(--outline-gray-1);
+    --icon-stroke: currentColor;
+    --icon-fill: none;
+}
+
+body .body-sidebar .standard-items-band .item-anchor.navbar-modal-search-mobile:hover,
+body .body-sidebar .standard-items-band .item-anchor.sidebar-notification:hover {
+    color: var(--red-theme-brand);
+    background: var(--surface-gray-2);
+}
+
+html[data-theme="dark"] body .body-sidebar .standard-items-band .item-anchor.navbar-modal-search-mobile,
+html[data-theme="dark"] body .body-sidebar .standard-items-band .item-anchor.sidebar-notification {
+    color: var(--ink-gray-8);
+}
