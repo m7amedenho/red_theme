@@ -1,0 +1,8 @@
+﻿.centered.splash img[src*="/assets/erpnext/images/erpnext-logo.svg"] {
+    content: url("/assets/red_theme/images/redtch.svg?v=20261103-1");
+    width: auto !important;
+    max-width: 200px !important;
+    max-height: 200px;
+    height: auto !important;
+    object-fit: contain;
+}
