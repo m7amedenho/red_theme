@@ -97,9 +97,9 @@ employee_field_value' and 'timestamp' are required.,قيمة حقل الموظف
 (G) Sum of Change in Stock Value,(ز) مجموع التغير في قيمة المخزون
 (Good Units Produced / Total Units Produced) × 100,(الوحدات السليمة المنتجة / إجمالي الوحدات المنتجة) × 100
 (H) Change in Stock Value (FIFO Queue),(ح) التغير في قيمة المخزون (طابور الوارد أولاً يصرف أولاً)
-(H) Valuation Rate,(ط) معدل التقييم
+(H) Valuation Rate,(ط) تكلفة الوحدة
 (Hour Rate / 60) * Actual Operation Time,(معدل الساعة / 60) * وقت التشغيل الفعلي
-(I) Valuation Rate,(I) معدل التقييم
+(I) Valuation Rate,(I) تكلفة الوحدة
 (J) Valuation Rate as per FIFO,(J) معدل التقييم بناءً على الوارد أولاً يصرف أولاً
 (K) Valuation = Value (D) ÷ Qty (A),(K) التقييم = القيمة (D) ÷ الكمية (A)
 (Mandatory),(إلزامي)
@@ -3759,7 +3759,7 @@ Current State,الحالة الحالية
 Current Status,الوضع الحالي
 Current Stock,المخزون الحالي
 Current Time,الوقت الحالي
-Current Valuation Rate,معدل التقييم الحالي
+Current Valuation Rate,تكلفة الوحدة الحالية
 Current Value,القيمة الحالية
 Current Work Experience,خبرة العمل الحالية
 Current status,الوضع الحالي
@@ -16623,8 +16623,8 @@ Valuation,التقييم
 Valuation (I - K),التقييم (I - K)
 Valuation Field Type,نوع حقل التقييم
 Valuation Method,طريقة التقييم
-Valuation Rate,معدل التقييم
-Valuation Rate (In / Out),معدل التقييم (وارد / صادر)
+Valuation Rate,تكلفة الوحدة
+Valuation Rate (In / Out),تكلفة الوحدة (وارد / صادر)
 Valuation Rate Missing,معدل التقييم مفقود
 "Valuation Rate for the Item {0}, is required to do accounting entries for {1} {2}.",معدل التقييم للصنف {0}، مطلوب لإجراء القيود المحاسبية لـ {1} {2}.
 Valuation Rate is mandatory if Opening Stock entered,معدل التقييم إلزامي إذا تم إدخال المخزون الافتتاحي
@@ -19147,8 +19147,8 @@ Show Alternate UOM Balance,إظهار رصيد وحدة القياس البدي�
 (B) Expected Balance Qty,(ب) الكمية المتوقعة للرصيد
 (C) Change in Stock Value,(ج) التغير في قيمة المخزون
 (D) Expected Change in Stock Value,(د) التغير المتوقع في قيمة المخزون
-(E) Valuation Rate,(هـ) معدل التقييم
-(F) Expected Valuation Rate,(و) معدل التقييم المتوقع
+(E) Valuation Rate,(هـ) تكلفة الوحدة
+(F) Expected Valuation Rate,(و) تكلفة الوحدة المتوقعة
 (G) Balance Stock Value,(ز) رصيد قيمة المخزون
 (H) Expected Balance Stock Value,(ح) قيمة الرصيد المتوقع للأسهم
 1 raw material,1 مادة خام
