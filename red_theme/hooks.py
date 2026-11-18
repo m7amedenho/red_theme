@@ -281,9 +281,14 @@ app_include_css = [
     "/assets/red_theme/css/cairo.css?v=20261026-2",
     "/assets/red_theme/css/dock_labels.css?v=20261026-3",
     "/assets/red_theme/css/enterprise.css?v=20261103-1",
-    "/assets/red_theme/css/splash.css?v=20261103-1",
+    "/assets/red_theme/css/splash.css?v=20261118-2",
 ]
 
-web_include_css = ["/assets/red_theme/css/login.css?v=20261118-1"]
+web_include_css = ["/assets/red_theme/css/login.css?v=20261118-2"]
+
+website_context = {
+    "favicon": "/assets/red_theme/images/redtch.svg?v=20261118-2",
+    "splash_image": "/assets/red_theme/images/redtch.svg?v=20261118-2",
+}
 
 fixtures = [{"doctype": "Translation", "filters": [["language", "=", "ar"]]}]
