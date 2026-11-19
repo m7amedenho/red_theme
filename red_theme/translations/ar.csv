@@ -21029,6 +21029,8 @@ No private workspaces yet,لا توجد مساحات عمل خاصة بعد
 A private workspace is yours alone. Only you can see it.,مساحة العمل الخاصة ملك لك وحدك، ولا يمكن لغيرك رؤيتها.
 All apps,كل التطبيقات
 Open the app dock,فتح شريط التطبيقات
+Credit Sale Not Allowed,البيع الآجل غير مسموح
+Customer {0} has no approved credit limit. This invoice would leave {1} {2} unpaid. Record full payment on the invoice or set an approved credit limit for this company.,العميل {0} ليس له سقف دين معتمد. ستترك هذه الفاتورة مبلغًا غير مسدد قدره {1} {2}. سجّل سدادًا كاملًا للفاتورة أو حدد سقف دين معتمدًا لهذا القطاع.
 January,يناير
 February,فبراير
 March,مارس
