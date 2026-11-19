@@ -123,6 +123,73 @@ body .btn:not(.btn-reset):focus-visible {
     outline-offset: 2px;
 }
 
+/* Report tables: restrained but complete row/column grid in light and dark modes. */
+body {
+    --red-theme-report-grid: var(--outline-gray-2, var(--border-color));
+    --red-theme-report-grid-strong: var(--outline-gray-3, var(--border-color));
+    --red-theme-report-grid: color-mix(in srgb, var(--text-muted) 28%, transparent);
+    --red-theme-report-grid-strong: color-mix(in srgb, var(--text-muted) 42%, transparent);
+}
+
+body .query-report .datatable,
+body .report-view .datatable,
+body .report-wrapper .datatable {
+    border: 1px solid var(--red-theme-report-grid-strong);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+body .query-report .datatable .dt-cell,
+body .report-view .datatable .dt-cell,
+body .report-wrapper .datatable .dt-cell {
+    border-block-end: 1px solid var(--red-theme-report-grid) !important;
+    border-inline-end: 1px solid var(--red-theme-report-grid) !important;
+    box-sizing: border-box;
+}
+
+body .query-report .datatable .dt-cell:last-child,
+body .report-view .datatable .dt-cell:last-child,
+body .report-wrapper .datatable .dt-cell:last-child {
+    border-inline-end: 0 !important;
+}
+
+body .query-report .datatable .dt-row:last-child .dt-cell,
+body .report-view .datatable .dt-row:last-child .dt-cell,
+body .report-wrapper .datatable .dt-row:last-child .dt-cell {
+    border-block-end: 0 !important;
+}
+
+body .query-report .datatable .dt-row-header .dt-cell,
+body .query-report .datatable .dt-cell--header,
+body .report-view .datatable .dt-row-header .dt-cell,
+body .report-view .datatable .dt-cell--header,
+body .report-wrapper .datatable .dt-row-header .dt-cell,
+body .report-wrapper .datatable .dt-cell--header {
+    border-block-end-color: var(--red-theme-report-grid-strong) !important;
+}
+
+/* Frappe Report View can render with list-row markup instead of DataTable. */
+body .report-view .list-row-container {
+    border-block-end: 1px solid var(--red-theme-report-grid) !important;
+}
+
+body .report-view .list-row-head,
+body .report-view .list-row {
+    border-inline-start: 1px solid var(--red-theme-report-grid-strong);
+    border-inline-end: 1px solid var(--red-theme-report-grid-strong);
+}
+
+body .report-view .list-row-head .list-row-col,
+body .report-view .list-row .list-row-col {
+    border-inline-end: 1px solid var(--red-theme-report-grid) !important;
+    padding-inline: 10px;
+}
+
+body .report-view .list-row-head .list-row-col:last-child,
+body .report-view .list-row .list-row-col:last-child {
+    border-inline-end: 0 !important;
+}
+
 /* Navigation remains quiet, with one consistent edge between surfaces. */
 body .body-sidebar,
 body.dock-pinned .dock {
