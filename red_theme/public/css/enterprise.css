@@ -333,10 +333,23 @@ body .dock .dock-item {
     --icon-stroke: currentColor;
 }
 
+/* Flow is injected by Frappe after the regular dock entries. Keep its new
+   icon on the same neutral palette instead of using the SVG's own color. */
+body .dock .dock-item:has(use[href="#icon-flow"]) {
+    color: var(--dock-ink) !important;
+    --icon-stroke: currentColor;
+    --icon-fill: currentColor;
+}
+
 body .dock .dock-items .dock-item:hover,
 body .dock .dock-utilities .dock-item:hover {
     background: #2d3035;
     color: var(--dock-ink-hover);
+}
+
+body .dock .dock-item:has(use[href="#icon-flow"]):hover {
+    background: #2d3035;
+    color: var(--dock-ink-hover) !important;
 }
 
 body .dock .dock-items .dock-item.active {
