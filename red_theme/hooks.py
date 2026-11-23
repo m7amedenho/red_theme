@@ -280,7 +280,7 @@ app_include_js = "/assets/red_theme/js/dock_labels.js?v=20261026-4"
 app_include_css = [
     "/assets/red_theme/css/cairo.css?v=20261026-2",
     "/assets/red_theme/css/dock_labels.css?v=20261026-3",
-    "/assets/red_theme/css/enterprise.css?v=20261119-1",
+    "/assets/red_theme/css/enterprise.css?v=20261123-1",
     "/assets/red_theme/css/splash.css?v=20261118-2",
 ]
 

@@ -453,7 +453,8 @@ html[data-theme="dark"] body .frappe-control .form-control:disabled {
 }
 
 /* Clear primary action and restrained light secondary buttons. */
-body .es-button.primary-action[data-variant="solid"]:not(:disabled) {
+body .es-button.primary-action[data-variant="solid"]:not(:disabled),
+body .es-button.primary-action-menu:not(:disabled) {
     background: linear-gradient(180deg, #c92f3b 0%, #a91f2d 100%);
     border-color: #9b1c29;
     color: #fff;
@@ -461,14 +462,16 @@ body .es-button.primary-action[data-variant="solid"]:not(:disabled) {
 }
 
 @media (hover: hover) {
-    body .es-button.primary-action[data-variant="solid"]:hover:not(:disabled) {
+    body .es-button.primary-action[data-variant="solid"]:hover:not(:disabled),
+    body .es-button.primary-action-menu:hover:not(:disabled) {
         background: linear-gradient(180deg, #b92533 0%, #941b28 100%);
         border-color: #861823;
         color: #fff;
     }
 }
 
-body .es-button.primary-action[data-variant="solid"]:active:not(:disabled) {
+body .es-button.primary-action[data-variant="solid"]:active:not(:disabled),
+body .es-button.primary-action-menu:active:not(:disabled) {
     background: linear-gradient(180deg, #9e1e2b 0%, #811724 100%);
     border-color: #74141f;
     color: #fff;
