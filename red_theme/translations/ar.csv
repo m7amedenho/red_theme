@@ -1,4 +1,4 @@
-Address,العنوان
+Address,العناوين
 Amount,المبلغ
 BOM,قائمة المواد
 Default Work In Progress Warehouse,مخزن الأعمال تحت التنفيذ الافتراضي
@@ -155,7 +155,7 @@ employee_field_value' and 'timestamp' are required.,قيمة حقل الموظف
 1 row to {0},صف واحد إلى {0}
 1 second ago,منذ ثانية واحدة
 1 week ago,منذ أسبوع واحد
-1 year ago,منذ عام واحد
+1 year ago,منذ سنة واحدة
 1-10,2026-01-10
 1,1
 1000+,1000+
@@ -561,7 +561,7 @@ Accounting,محاسبة
 Accounting & Payment,المحاسبة والدفع
 Accounting & Payroll,المحاسبة والرواتب
 Accounting Details,تفاصيل المحاسبة
-Accounting Dimension,البعد المحاسبي
+Accounting Dimension,بُعد محاسبي
 Accounting Dimension <b>{0}</b> is required for 'Balance Sheet' account {1}.,البعد المحاسبي <b>{0}</b> مطلوب لحساب 'الميزانية العمومية' {1}.
 Accounting Dimension <b>{0}</b> is required for 'Profit and Loss' account {1}.,البعد المحاسبي <b>{0}</b> مطلوب لحساب 'الربح والخسارة' {1}.
 Accounting Dimension Detail,تفاصيل البعد المحاسبي
@@ -590,9 +590,9 @@ Accounts Included in Report,الحسابات المضمنة في التقرير
 Accounts Manager,مدير الحسابات
 Accounts Missing Error,خطأ الحسابات المفقودة
 Accounts Missing from Report,الحسابات المفقودة من التقرير
-Accounts Payable,الحسابات الدائنة
+Accounts Payable,أرصدة الموردين الدائنة
 Accounts Payable Summary,ملخص الحسابات الدائنة
-Accounts Receivable,الحسابات المدينة
+Accounts Receivable,أرصدة العملاء المدينة
 Accounts Receivable / Payable Tuning,ضبط الحسابات المدينة / الدائنة
 Accounts Receivable Credit Account,حساب ائتمان الحسابات المدينة
 Accounts Receivable Discounted Account,الحساب المخصوم للحسابات المدينة
@@ -746,7 +746,7 @@ Add Gray Background,إضافة خلفية رمادية
 Add Group,إضافة مجموعة
 Add Indexes,إضافة فهارس
 Add Item,إضافة صنف
-Add Items,إضافة أصناف
+Add Items,إضافة الأصناف
 Add Items in the Purpose Table,إضافة أصناف في جدول الغرض
 Add Lead to Prospect,إضافة عميل محتمل إلى مرتقب
 Add Leads,إضافة عملاء محتملين
@@ -865,8 +865,7 @@ Additional Notes,ملاحظات إضافية
 Additional Operating Cost,تكلفة تشغيل إضافية
 Additional PF,صندوق ادخار إضافي
 Additional Permissions,أذونات إضافية
-Additional Salary,راتب إضافي
-Additional Salary,راتب إضافي
+Additional Salary,مبلغ إضافي أو خصم من الراتب
 Additional Salary for referral bonus can only be created against Employee Referral with status {0},لا يمكن إنشاء راتب إضافي لمكافأة الإحالة إلا مقابل إحالة موظف بحالة {0}
 Additional Salary for this salary component with {0} enabled already exists for this date,يوجد راتب إضافي لمكون الراتب هذا مع تمكين {0} بالفعل لهذا التاريخ
 Additional Salary: {0} already exist for Salary Component: {1} for period {2} and {3},الراتب الإضافي: {0} موجود بالفعل لمكون الراتب: {1} للفترة {2} و {3}
@@ -875,10 +874,9 @@ Additional Transferred Qty,الكمية المنقولة الإضافية
 Additional Transferred Qty {0}|||,الكمية المنقولة الإضافية {0}|||
 Additional information regarding the customer.,معلومات إضافية بخصوص العميل.
 Additional {0} {1} of item {2} required as per BOM to complete this transaction,يلزم إضافة {0} {1} من الصنف {2} وفقًا لقائمة المواد لإكمال هذه المعاملة
-Address,العنوان
 Address & Contact,العنوان وجهة الاتصال
 Address & Contacts,العنوان وجهات الاتصال
-Address And Contacts,العنوان وجهات الاتصال
+Address And Contacts,العناوين وجهات الاتصال
 Address Desc,وصف العنوان
 Address HTML,HTML العنوان
 Address Line 1,سطر العنوان 1
@@ -926,7 +924,7 @@ Advance Paid,الدفعة المقدمة المدفوعة
 Advance Paid (Company Currency),الدفعة المقدمة المدفوعة (عملة الشركة)
 Advance Payment,دفعة مقدمة
 Advance Payment Date,تاريخ الدفعة المقدمة
-Advance Payment Ledger Entry,قيد دفتر أستاذ الدفعة المقدمة
+Advance Payment Ledger Entry,قيد دفتر المدفوعات المقدمة
 Advance Payment Status,حالة الدفعة المقدمة
 Advance Payments,الدفعات المقدمة
 Advance Tax,ضريبة مقدمة
@@ -1313,7 +1311,7 @@ Amount that has been paid against this advance,المبلغ الذي تم دفع
 Amount to Bill,المبلغ المتبقي للفوترة
 Amount {0} {1} against {2} {3},المبلغ {0} {1} مقابل {2} {3}
 Amount {0} {1} deducted against {2},المبلغ {0} {1} المخصوم مقابل {2}
-Amount {0} {1} transferred from {2} to {3},المبلغ {0} {1} المحول من {2} إلى {3}
+Amount {0} {1} transferred from {2} to {3},مبلغ {0} {1} تم تحويله من {2} إلى {3}
 Amount {0} {1} {2} {3},المبلغ {0} {1} {2} {3}
 Amounts,المبالغ
 Ampere,أمبير
@@ -1469,20 +1467,20 @@ Appointment Created Successfully,تاريخ الموعد
 Appointment Date,تفاصيل الموعد
 Appointment Details,مدة الموعد (بالدقائق)
 Appointment Duration (In Minutes),خطاب التعيين
-Appointment Letter,قالب خطاب التعيين
-Appointment Letter Template,محتوى خطاب التعيين
+Appointment Letter,خطاب تعيين
+Appointment Letter Template,قالب خطاب التعيين
 Appointment Letter content,تم تعطيل جدولة المواعيد
 Appointment Scheduling Disabled,تم تعطيل جدولة المواعيد لهذا الموقع
 Appointment Scheduling has been disabled for this site,موعد مع
 Appointment With,تم إنشاء الموعد. ولكن لم يتم العثور على عميل محتمل. يرجى التحقق من البريد الإلكتروني للتأكيد
 Appointment was created. But no lead was found. Please check the email to confirm,التقييم
-Appraisal,دورة التقييم
-Appraisal Cycle,هدف التقييم
+Appraisal,تقييم الأداء
+Appraisal Cycle,دورة التقييم
 Appraisal Goal,مجال النتائج الرئيسية للتقييم
 Appraisal KRA,ربط التقييم
 Appraisal Linking,نظرة عامة على التقييم
-Appraisal Overview,قالب التقييم
-Appraisal Template,هدف قالب التقييم
+Appraisal Overview,نظرة عامة على التقييمات
+Appraisal Template,قالب التقييم
 Appraisal Template Goal,قالب التقييم مفقود
 Appraisal Template Missing,عنوان قالب التقييم
 Appraisal Template Title,لم يتم العثور على قالب تقييم لبعض المسميات الوظيفية.
@@ -1573,10 +1571,10 @@ As per your assigned Salary Structure you cannot apply for benefits,حسب هي�
 "As {0} is enabled, you can not enable {1}.",نظراً لأن {0} مفعل، لا يمكنك تفعيل {1}.
 Ask,اسأل
 Assembly Items,أصناف التجميع
-Asset,الأصل
+Asset,أصل
 Asset Account,حساب الأصل
 Asset Activity,نشاط الأصل
-Asset Capitalization,رسملة الأصل
+Asset Capitalization,رسملة أصل
 Asset Capitalization Asset Item,صنف أصل رسملة الأصل
 Asset Capitalization Service Item,صنف خدمة رسملة الأصل
 Asset Capitalization Stock Item,صنف مخزون رسملة الأصل
@@ -1602,7 +1600,7 @@ Asset Maintenance,صيانة الأصل
 Asset Maintenance Log,سجل صيانة الأصل
 Asset Maintenance Task,مهمة صيانة الأصل
 Asset Maintenance Team,فريق صيانة الأصل
-Asset Movement,حركة الأصل
+Asset Movement,حركة أصل
 Asset Movement Item,صنف حركة الأصل
 Asset Movement record {0} created,تم إنشاء سجل حركة الأصل {0}
 Asset Name,اسم الأصل
@@ -1616,13 +1614,13 @@ Asset Repair,إصلاح الأصل
 Asset Repair Consumed Item,صنف مستهلك في إصلاح الأصل
 Asset Repair Purchase Invoice,فاتورة شراء إصلاح الأصل
 Asset Settings,إعدادات الأصول
-Asset Shift Allocation,تخصيص وردية الأصل
-Asset Shift Factor,معامل وردية الأصل
+Asset Shift Allocation,تخصيص وردية تشغيل للأصل
+Asset Shift Factor,معامل وردية تشغيل الأصل
 Asset Shift Factor {0} is set as default currently. Please change it first.,معامل وردية الأصل {0} معين كافتراضي حالياً. يرجى تغييره أولاً.
 Asset Status,حالة الأصل
 Asset Type,نوع الأصل
 Asset Value,قيمة الأصل
-Asset Value Adjustment,تسوية قيمة الأصل
+Asset Value Adjustment,تسوية قيمة أصل
 Asset Value Adjustment cannot be posted before Asset's purchase date <b>{0}</b>.,لا يمكن ترحيل تسوية قيمة الأصل قبل تاريخ شراء الأصل <b>{0}</b>.
 Asset Value Analytics,تحليلات قيمة الأصول
 Asset cancelled,تم إلغاء الأصل
@@ -1766,7 +1764,7 @@ Attachments,المرفقات
 Attempted,تمت المحاولة
 Attempting Connection to QZ Tray...,جاري محاولة الاتصال بـ QZ Tray...
 Attempting to launch QZ Tray...,جاري محاولة تشغيل QZ Tray...
-Attendance,الحضور
+Attendance,حضور
 Attendance & Leaves,الحضور والإجازات
 Attendance Calendar,تقويم الحضور
 Attendance Count,عدد مرات الحضور
@@ -1776,7 +1774,7 @@ Attendance From Date,الحضور من تاريخ
 Attendance From Date and Attendance To Date is mandatory,الحضور من تاريخ والحضور إلى تاريخ إلزامي
 Attendance ID,معرف الحضور
 Attendance Marked,تم تسجيل الحضور
-Attendance Request,طلب حضور
+Attendance Request,طلب تعديل الحضور
 Attendance Request History,سجل طلبات الحضور
 Attendance Settings,إعدادات الحضور
 Attendance To Date,الحضور إلى تاريخ
@@ -2002,7 +2000,7 @@ BOM 2,قائمة المواد 2
 BOM Comparison Tool,أداة مقارنة قائمة المواد
 BOM Configuration,إعدادات قائمة المواد
 BOM Created,تم إنشاء قائمة المواد
-BOM Creator,منشئ قائمة المواد
+BOM Creator,منشئ قوائم المواد
 BOM Creator Item,صنف منشئ قائمة المواد
 BOM Detail No,رقم تفاصيل قائمة المواد
 BOM Explorer,مستكشف قائمة المواد
@@ -2092,7 +2090,7 @@ Balance Stock Qty,كمية رصيد المخزون
 Balance Stock Value,قيمة رصيد المخزون
 Balance Type,نوع الرصيد
 Balance Value,قيمة الرصيد
-Balance for Account {0} must always be {1},الرصيد للحساب {0} يجب أن يكون دائماً {1}
+Balance for Account {0} must always be {1},الحساب {0}: الرصيد لا يسمح بإتمام العملية. يجب أن يظل الرصيد {1}.
 Balance must be,يجب أن يكون الرصيد
 Bank,البنك
 Bank / Cash Account,حساب البنك / النقد
@@ -2122,7 +2120,7 @@ Bank Guarantee Type,نوع خطاب الضمان البنكي
 Bank Name,اسم البنك
 Bank Overdraft Account,حساب سحب على المكشوف
 Bank Reconciliation Statement,مذكرة تسوية البنك
-Bank Reconciliation Tool,أداة تسوية البنك
+Bank Reconciliation Tool,أداة التسوية البنكية
 Bank Remittance,حوالة بنكية
 Bank Statement Import,استيراد كشف حساب بنكي
 Bank Statement balance as per General Ledger,رصيد كشف الحساب البنكي وفقاً لدفتر الأستاذ العام
@@ -2191,14 +2189,14 @@ Basic Amount (Company Currency),المبلغ الأساسي (بعملة الشر
 Basic Info,المعلومات الأساسية
 Basic Rate (Company Currency),السعر الأساسي (بعملة الشركة)
 Basic Rate (as per Stock UOM),السعر الأساسي (وفقاً لوحدة قياس المخزون)
-Batch,دفعة
+Batch,تشغيلة
 Batch Description,وصف الدفعة
 Batch Details,تفاصيل الدفعة
 Batch Expiry Date,تاريخ انتهاء صلاحية الدفعة
 Batch ID,معرف الدفعة
 Batch ID is mandatory,معرف الدفعة إلزامي
-Batch Item Expiry Status,حالة انتهاء صلاحية صنف الدفعة
-Batch No,رقم الدفعة
+Batch Item Expiry Status,حالة انتهاء صلاحية التشغيلات
+Batch No,رقم التشغيلة
 Batch No is mandatory,رقم الدفعة إلزامي
 Batch No {0} does not exists,رقم الدفعة {0} غير موجود
 Batch No {0} is linked with Item {1} which has serial no. Please scan serial no instead.,رقم الدفعة {0} مرتبط بالصنف {1} الذي يحتوي على رقم تسلسلي. يرجى مسح الرقم التسلسلي بدلاً من ذلك.
@@ -2220,7 +2218,7 @@ Batch {0} and Warehouse,الدفعة {0} والمخزن
 Batch {0} is not available in warehouse {1},الدفعة {0} غير متاحة في المخزن {1}
 Batch {0} of Item {1} has expired.,انتهت صلاحية الدفعة {0} للصنف {1}.
 Batch {0} of Item {1} is disabled.,الدفعة {0} للصنف {1} معطلة.
-Batch-Wise Balance History,سجل الرصيد حسب الدفعة
+Batch-Wise Balance History,سجل الأرصدة حسب التشغيلة
 Batchwise Valuation,التقييم حسب الدفعة
 Before,قبل
 Before Cancel,قبل الإلغاء
@@ -2312,7 +2310,7 @@ Biweekly,كل أسبوعين
 Black,أسود
 Blank Line,سطر فارغ
 Blank Template,قالب فارغ
-Blanket Order,طلب شامل / أمر توريد مفتوح
+Blanket Order,أمر توريد مفتوح
 Blanket Order Allowance (%),نسبة السماح في الطلب الشامل (%)
 Blanket Order Item,صنف الطلب الشامل
 Blanket Order Rate,سعر الطلب الشامل
@@ -2364,7 +2362,7 @@ Bottom Left,أسفل اليسار
 Bottom Right,أسفل اليمين
 Bounced,مرتجع / مرفوض
 Box,صندوق
-Branch,فرع
+Branch,الفروع
 Branch Code,رمز الفرع
 Branch: {0},الفرع: {0}
 Brand,العلامة التجارية
@@ -2490,7 +2488,7 @@ CRM-OPP-.YYYY.-,CRM-OPP-.YYYY.-
 CSS,CSS
 CSS Class,فئة CSS
 CSS selector for the element you want to highlight.,محدد CSS للعنصر الذي تريد إبرازه.
-CSV,CSV
+CSV,ملف CSV
 CTC,تكلفة الشركة (CTC)
 CUST-.YYYY.-,CUST-.YYYY.-
 CWIP Account,حساب الأعمال الرأسمالية قيد التنفيذ
@@ -2551,7 +2549,7 @@ Calorie (Mean),سعرة حرارية (متوسط)
 Calorie (Th),سعرة حرارية (حراري)
 Calorie/Seconds,سعرة حرارية/ثانية
 Camera,الكاميرا
-Campaign,الحملة
+Campaign,الحملات التسويقية
 Campaign Description (Optional),وصف الحملة (اختياري)
 Campaign Efficiency,كفاءة الحملة
 Campaign Email Schedule,جدول بريد الحملة
@@ -2780,7 +2778,7 @@ Carry Forward Communication and Comments,ترحيل المراسلات والت�
 Carry Forwarded Leaves,الإجازات المُرحلة
 Cash,نقد
 Cash Entry,قيد نقدي
-Cash Flow,التدفق النقدي
+Cash Flow,قائمة التدفقات النقدية
 Cash Flow Statement,قائمة التدفقات النقدية
 Cash Flow from Financing,التدفق النقدي من التمويل
 Cash Flow from Investing,التدفق النقدي من الاستثمار
@@ -3132,7 +3130,7 @@ Communication Type,نوع المراسلة
 Communication secret not set,سر المراسلة غير معين
 Compact Item Print,طباعة الصنف المدمجة
 Companies,الشركات
-Company,الشركة
+Company,القطاع
 Company Abbreviation,اختصار الشركة
 Company Abbreviation cannot have more than 5 characters,لا يمكن أن يحتوي اختصار الشركة على أكثر من 5 أحرف
 Company Account,حساب الشركة
@@ -3320,7 +3318,7 @@ Consumed Stock Total Value,إجمالي قيمة المخزون المستهلك
 Consumed quantity of item {0} exceeds transferred quantity.,الكمية المستهلكة للصنف {0} تتجاوز الكمية المنقولة.
 Consumer Products,المنتجات الاستهلاكية
 Consumption Rate,معدل الاستهلاك
-Contact,جهة اتصال
+Contact,جهات الاتصال
 Contact / email not found. Did not add attendee for -<br>{0},لم يتم العثور على جهة الاتصال / البريد الإلكتروني. لم يتم إضافة الحاضر لـ -<br>{0}
 Contact Desc,وصف جهة الاتصال
 Contact Details,تفاصيل جهة الاتصال
@@ -3421,7 +3419,7 @@ Cost,تخصيص التكلفة
 Cost Allocation,نسبة تخصيص التكلفة %
 Cost Allocation %,تخصيص التكلفة / خسارة العملية
 Cost Allocation / Process Loss,مركز التكلفة
-Cost Center,مركز التكلفة
+Cost Center,مركز تكلفة
 Cost Center Allocation,نسبة تخصيص مركز التكلفة
 Cost Center Allocation Percentage,نسب تخصيص مركز التكلفة
 Cost Center Allocation Percentages,اسم مركز التكلفة
@@ -3497,7 +3495,7 @@ Country Setup failed,بلد المنشأ
 Country of Origin,بلد الإقامة
 Country of Residence,المقاطعة
 County,المقاطعة
-Coupon Code,رمز القسيمة
+Coupon Code,كود الخصم
 Coupon Code Based,بناءً على رمز القسيمة
 Coupon Description,وصف القسيمة
 Coupon Name,اسم القسيمة
@@ -3810,25 +3808,24 @@ Custom delimiters,تمت إعادة تسمية الحقل المخصص إلى {0
 Custom field renamed to {0} successfully.,يجب أن ترجع طريقة get_list المخصصة لـ {0} كائن QueryBuilder أو لا شيء، تم الحصول على {1}
 "Custom get_list method for {0} must return a QueryBuilder object or None, got {1}",مخصص؟
 Custom?,العميل
-Customer,العميل
-Customer,العميل
+Customer,عميل
 Customer / Item / Item Group,عنوان العميل / العميل المحتمل
 Customer / Lead Address,العميل > مجموعة العملاء > المنطقة
 Customer > Customer Group > Territory,اكتساب العملاء والولاء
-Customer Acquisition and Loyalty,عنوان العميل
+Customer Acquisition and Loyalty,اكتساب وولاء العملاء
 Customer Address,عناوين وجهات اتصال العميل
 Customer Addresses And Contacts,عناوين العملاء وجهات الاتصال
 Customer Advances,رمز العميل
 Customer Code,جهة اتصال العميل
 Customer Contact,البريد الإلكتروني لجهة اتصال العميل
 Customer Contact Email,الرصيد الدائن للعميل
-Customer Credit Balance,الحد الائتماني للعميل
+Customer Credit Balance,رصيد ائتمان العميل
 Customer Credit Limit,عملة العميل
 Customer Currency,إعدادات العميل الافتراضية
 Customer Defaults,تفاصيل العميل
 Customer Details,ملاحظات العملاء
 Customer Feedback,مجموعة العملاء
-Customer Group,صنف مجموعة العملاء
+Customer Group,مجموعة عملاء
 Customer Group Item,اسم مجموعة العملاء
 Customer Group Name,مجموعة العملاء: {0} غير موجودة
 Customer Group: {0} does not exist,مجموعات العملاء
@@ -3879,7 +3876,7 @@ Customer/Lead Name,العميل:
 Customer:,العميل:
 Customer:,العملاء
 Customers,العملاء بدون أي معاملات مبيعات
-Customers Without Any Sales Transactions,لم يتم تحديد عملاء.
+Customers Without Any Sales Transactions,عملاء بدون معاملات مبيعات
 Customers not selected.,خصم حسب العميل
 Customerwise Discount,تخصيص
 Customization,تم تجاهل التخصيصات
@@ -3927,7 +3924,7 @@ Danger,داكن
 Dark,لون داكن
 Dark Color,سمة داكنة
 Dark Theme,لوحة التحكم
-Dashboard,لوحة التحكم
+Dashboard,الإحصائيات
 Dashboard Chart,حقل لوحة التحكم
 Dashboard Chart Field,رابط لوحة التحكم
 Dashboard Chart Link,مصدر لوحة التحكم
@@ -4288,7 +4285,7 @@ Delivery Date,تاريخ التسليم
 Delivery Details,تفاصيل التسليم
 Delivery From Date,التسليم من تاريخ
 Delivery Manager,مدير التسليم
-Delivery Note,إذن التسليم
+Delivery Note,إذن تسليم
 Delivery Note Item,صنف إذن التسليم
 Delivery Note No,رقم إذن التسليم
 Delivery Note Packed Item,الصنف المعبأ في إذن التسليم
@@ -4320,7 +4317,7 @@ Demo Data creation failed.,فصل إنشاء البيانات التجريبية
 Demo data cleared,تم مسح البيانات التجريبية
 Demo data creation failed. Check notifications for more info.,فصل إنشاء البيانات التجريبية. تحقق من الإشعارات لمزيد من المعلومات.
 Deny,رفض
-Department,القسم
+Department,الأقسام
 Department Approver,معتمد القسم
 Department Stores,المتاجر الكبرى
 Department Wise Openings,الوظائف الشاغرة حسب القسم
@@ -4371,7 +4368,7 @@ Description of Content,وصف المحتوى
 Description of a Job Opening,وصف الوظيفة الشاغرة
 Description to inform the user about any action that is going to be performed,وصف لإعلام المستخدم بأي إجراء سيتم تنفيذه
 "Descriptive name for your template (e.g., 'Standard P&L', 'Detailed Balance Sheet')",اسم وصفي لقالبك (على سبيل المثال، 'الأرباح والخسائر القياسية'، 'الميزانية العمومية المفصلة')
-Designation,المسمى الوظيفي
+Designation,المسميات الوظيفية
 Designation Skill,مهارة المسمى الوظيفي
 Designation: {0},المسمى الوظيفي: {0}
 Designer,المصمم
@@ -4984,16 +4981,15 @@ Embed code copied,تم نسخ رمز التضمين
 Emergency Contact,جهة اتصال للطوارئ
 Emergency Contact Name,اسم جهة اتصال الطوارئ
 Emergency Phone,هاتف الطوارئ
-Employee,الموظف
-Employee,الموظف
+Employee,موظف
 Employee A/C Number,رقم حساب الموظف
-Employee Advance,سلفة الموظف
+Employee Advance,سلفة موظف
 Employee Advance Account,حساب سلفة الموظف
 Employee Advance Balance,رصيد سلفة الموظف
 Employee Advance Summary,ملخص سلفة الموظف
 Employee Advances,سلف الموظفين
 Employee Analytics,تحليلات الموظفين
-Employee Attendance Tool,أداة حضور الموظفين
+Employee Attendance Tool,أداة تسجيل الحضور
 Employee Benefit Application,طلب مزايا الموظف
 Employee Benefit Application Detail,تفاصيل طلب مزايا الموظف
 Employee Benefit Claim,مطالبة بمزايا الموظف
@@ -5001,9 +4997,9 @@ Employee Benefit Detail,تفاصيل استحقاقات الموظف
 Employee Benefit Ledger,دفتر أستاذ استحقاقات الموظف
 Employee Benefits,استحقاقات الموظفين
 Employee Benefits Obligation,التزامات استحقاقات الموظفين
-Employee Birthday,تاريخ ميلاد الموظف
+Employee Birthday,أعياد ميلاد الموظفين
 Employee Boarding Activity,نشاط توجيه الموظف
-Employee Checkin,تسجيل حضور الموظف
+Employee Checkin,تسجيل دخول أو خروج الموظف
 Employee Checkin History,سجل حضور الموظف
 Employee Company,شركة الموظف
 Employee Cost Center,مركز تكلفة الموظف
@@ -5013,13 +5009,13 @@ Employee Education,تعليم الموظف
 Employee Emails,رسائل البريد الإلكتروني للموظف
 Employee Exit,خروج الموظف
 Employee Exit Settings,إعدادات خروج الموظف
-Employee Exits,خروج الموظفين
+Employee Exits,الموظفون المنتهية خدمتهم
 Employee External Work History,تاريخ العمل الخارجي للموظف
 Employee Feedback Criteria,معايير تقييم الموظف
 Employee Feedback Rating,تصنيف تقييم الموظف
-Employee Grade,درجة الموظف
-Employee Grievance,تظلم الموظف
-Employee Group,مجموعة الموظفين
+Employee Grade,الدرجة الوظيفية
+Employee Grievance,تظلّم موظف
+Employee Group,مجموعة موظفين
 Employee Group Table,جدول مجموعة الموظفين
 Employee Health Insurance,التأمين الصحي للموظف
 Employee Hours Utilization Based On Timesheet,استغلال ساعات الموظف بناءً على سجل الدوام
@@ -5027,7 +5023,7 @@ Employee ID,معرف الموظف
 Employee Image,صورة الموظف
 Employee Incentive,حافز الموظف
 Employee Info,معلومات الموظف
-Employee Information,معلومات الموظف
+Employee Information,بيانات الموظف
 Employee Internal Work History,تاريخ العمل الداخلي للموظف
 Employee Journey,رحلة الموظف
 Employee Leave Balance,رصيد إجازات الموظف
@@ -5036,16 +5032,16 @@ Employee Loan,سلفة الموظف
 Employee Name,اسم الموظف
 Employee Naming By,تسمية الموظف بواسطة
 Employee Number,رقم الموظف
-Employee Onboarding,توجيه الموظف الجديد
+Employee Onboarding,تهيئة موظف جديد
 Employee Onboarding Template,نموذج توجيه الموظف الجديد
 Employee Onboarding: {0} already exists for Job Applicant: {1},توجيه الموظف: {0} موجود بالفعل لمقدم طلب الوظيفة: {1}
 Employee Other Income,إيرادات أخرى للموظف
-Employee Performance Feedback,تقييم أداء الموظف
+Employee Performance Feedback,ملاحظات أداء الموظف
 Employee Promotion,ترقية الموظف
 Employee Promotion Details,تفاصيل ترقية الموظف
 Employee Promotion cannot be submitted before Promotion Date,لا يمكن تقديم ترقية الموظف قبل تاريخ الترقية
 Employee Property History,سجل عهدة الموظف
-Employee Referral,إحالة الموظف
+Employee Referral,إحالة مرشح من موظف
 Employee Referral {0} already exists for email: {1},إحالة الموظف {0} موجودة بالفعل للبريد الإلكتروني: {1}
 Employee Referral {0} is not applicable for referral bonus.,إحالة الموظف {0} غير قابلة لتطبيق مكافأة الإحالة.
 Employee Referrals,إحالات الموظفين
@@ -5053,7 +5049,7 @@ Employee Responsible,الموظف المسؤول
 Employee Responsible,الموظف المسؤول
 Employee Retained,الموظف المحتفظ به
 Employee Self Service,الخدمة الذاتية للموظف
-Employee Separation,إنهاء خدمة الموظف
+Employee Separation,إنهاء خدمة موظف
 Employee Separation Template,نموذج إنهاء خدمة الموظف
 Employee Settings,إعدادات الموظف
 Employee Skill,مهارة الموظف
@@ -5102,7 +5098,7 @@ Employee {0} relieved on {1} must be set as 'Left',الموظف {0} المخلى
 Employee: {0} have to complete minimum {1} years for gratuity,الموظف: {0} يجب أن يكمل الحد الأدنى {1} سنوات لمكافأة نهاية الخدمة
 Employees,الموظفون
 Employees HTML,الموظفون HTML
-Employees Working on a Holiday,الموظفون العاملون في يوم عطلة
+Employees Working on a Holiday,الموظفون العاملون في إجازة رسمية
 Employees cannot give feedback to themselves. Use {0} instead: {1},لا يمكن للموظفين تقييم أنفسهم. استخدم {0} بدلاً من ذلك: {1}
 Employees on Half Day HTML,الموظفون في إجازة نصف يوم HTML
 Employees will miss holiday reminders from {} until {}. <br> Do you want to proceed with this change?,سيفتقد الموظفون تذكيرات العطلات من {} إلى {}. <br> هل تريد المتابعة في هذا التغيير؟
@@ -5444,7 +5440,7 @@ Exempt Supplies,توريدات معفاة
 Exempted Role,الدور المعفى
 Exempted from Income Tax,معفى من ضريبة الدخل
 Exemption,إعفاء
-Exemption Category,فئة الإعفاء
+Exemption Category,فئة الإعفاء الضريبي
 Exemption Proofs,إثباتات الإعفاء
 Exemption Sub Category,الفئة الفرعية للإعفاء
 Exhibition,معرض
@@ -5499,7 +5495,7 @@ Expense Account,حساب المصروفات
 Expense Account Missing,حساب المصروفات مفقود
 Expense Approver,معتمد المصروفات
 Expense Approver Mandatory In Expense Claim,معتمد المصروفات إلزامي في مطالبة المصروفات
-Expense Claim,مطالبة مصروفات
+Expense Claim,مطالبة بمصروفات
 Expense Claim Account,حساب مطالبة المصروفات
 Expense Claim Advance,سلفة مطالبة المصروفات
 Expense Claim Detail,تفاصيل مطالبة المصروفات
@@ -6321,7 +6317,7 @@ Get Current Stock,الحصول على المخزون الحالي
 Get Customer Group Details,الحصول على تفاصيل مجموعة العملاء
 Get Delivery Schedule,الحصول على جدول التسليم
 Get Details From Declaration,الحصول على التفاصيل من الإقرار
-Get Employees,الحصول على الموظفين
+Get Employees,إحضار الموظفين
 Get Entries,الحصول على القيود
 Get Fields,الحصول على الحقول
 Get Finished Goods,الحصول على المنتجات النهائية
@@ -6403,7 +6399,7 @@ Go to {0} Page,الذهاب إلى صفحة {0}
 GoCardless Customer,عميل GoCardless
 GoCardless Mandate,تفويض GoCardless
 GoCardless Settings,إعدادات GoCardless
-Goal,هدف
+Goal,الهدف
 Goal Completion (%),إنجاز الهدف (%)
 Goal Score,درجة الهدف
 Goal Score (%),درجة الهدف (%)
@@ -6489,7 +6485,7 @@ Grievance,تظلم
 Grievance Against,تظلم ضد
 Grievance Against Party,تظلم ضد طرف
 Grievance Details,تفاصيل التظلم
-Grievance Type,نوع التظلم
+Grievance Type,نوع الشكوى
 Grocery,بقالة
 Gross Earnings,إجمالي الأرباح
 Gross Margin,إجمالي الهامش
@@ -6701,8 +6697,8 @@ Hold Invoice,تعليق الفاتورة
 Hold Type,نوع التعليق
 Holiday,عطلة
 Holiday Date {0} added multiple times,تمت إضافة تاريخ العطلة {0} عدة مرات
-Holiday List,قائمة العطلات
-Holiday List Assignment,تعيين قائمة العطلات
+Holiday List,قائمة الإجازات الرسمية
+Holiday List Assignment,تخصيص قائمة الإجازات
 Holiday List End,نهاية قائمة العطلات
 Holiday List Name,اسم قائمة العطلات
 Holiday List Start,بداية قائمة العطلات
@@ -6751,7 +6747,7 @@ I - J,I - J
 I - K,I - K
 "I guess you don't have access to any workspace yet, but you can create one just for yourself. Click on the <b>Create Workspace</b> button to create one.<br>",أعتقد أنه ليس لديك وصول إلى أي مساحة عمل بعد، ولكن يمكنك إنشاء واحدة لنفسك. انقر فوق زر <b>إنشاء مساحة عمل</b> لإنشاء واحدة.<br>
 IBAN,آيبان
-ID,المعرف
+ID,كود
 ID (name),المعرف (الاسم)
 ID (name) of the entity whose property is to be set,المعرف (الاسم) للكيان الذي سيتم تعيين خاصيته
 "IDs must contain only alphanumeric characters, not contain spaces, and should be unique.",يجب أن تحتوي المعرفات على أحرف أبجدية رقمية فقط، ولا تحتوي على مسافات، ويجب أن تكون فريدة.
@@ -7065,7 +7061,7 @@ In stock,في المخزون
 "In the case of multi-tier program, Customers will be auto assigned to the concerned tier as per their spent",في حالة البرنامج متعدد المستويات، سيتم تعيين العملاء تلقائيًا إلى المستوى المعني وفقًا لإنفاقهم
 "In this section, you can define Company-wide transaction-related defaults for this Item. Eg. Default Warehouse, Default Price List, Supplier, etc.",في هذا القسم، يمكنك تحديد الإعدادات الافتراضية المتعلقة بالمعاملات على مستوى الشركة لهذا الصنف. مثل المخزن الافتراضي، قائمة الأسعار الافتراضية، المورد، إلخ.
 Inactive,غير نشط
-Inactive Customers,عملاء غير نشطين
+Inactive Customers,العملاء غير النشطين
 Inactive Sales Items,أصناف مبيعات غير نشطة
 Inactive Status,حالة غير نشطة
 Inbox,صندوق الوارد
@@ -7125,10 +7121,10 @@ Income Source,مصدر الإيراد
 Income Tax Amount,مبلغ ضريبة الدخل
 Income Tax Breakup,تفصيل ضريبة الدخل
 Income Tax Component,مكون ضريبة الدخل
-Income Tax Computation,حساب ضريبة الدخل
+Income Tax Computation,احتساب ضريبة الدخل
 Income Tax Deducted Till Date,ضريبة الدخل المخصومة حتى تاريخه
-Income Tax Deductions,استقطاعات ضريبة الدخل
-Income Tax Slab,شريحة ضريبة الدخل
+Income Tax Deductions,خصومات ضريبة الدخل
+Income Tax Slab,شرائح ضريبة الدخل
 Income Tax Slab Other Charges,رسوم أخرى لشريحة ضريبة الدخل
 Income Tax Slab is mandatory since the Salary Structure {0} has a tax component {1},شريحة ضريبة الدخل إلزامية لأن هيكل الراتب {0} يحتوي على مكون ضريبي {1}
 Income Tax Slab must be effective on or before Payroll Period Start Date: {0},يجب أن تكون شريحة ضريبة الدخل فعالة في أو قبل تاريخ بدء فترة الرواتب: {0}
@@ -7317,7 +7313,7 @@ Internet,إنترنت
 Internet Publishing,نشر على الإنترنت
 Interval,فاصل زمني
 Interval should be between 1 to 59 MInutes,يجب أن يكون الفاصل الزمني بين 1 إلى 59 دقيقة
-Interview,مقابلة
+Interview,مقابلة شخصية
 Interview Detail,تفاصيل المقابلة
 Interview Details,تفاصيل المقابلة
 Interview Feedback,ملاحظات المقابلة
@@ -7535,7 +7531,7 @@ Invited By,مدعو بواسطة
 Invoice,فاتورة
 Invoice Cancellation,إلغاء الفاتورة
 Invoice Date,تاريخ الفاتورة
-Invoice Discounting,خصم الفاتورة
+Invoice Discounting,تمويل الفواتير بالخصم
 Invoice Document Type Selection Error,خطأ في تحديد نوع مستند الفاتورة
 Invoice Grand Total,المجموع الكلي للفاتورة
 Invoice ID,معرف الفاتورة
@@ -7656,8 +7652,8 @@ Is Published Field must be a valid fieldname,يجب أن يكون الحقل ا�
 Is Purchase Order Required for Purchase Invoice & Receipt Creation?,هل أمر الشراء مطلوب لإنشاء فاتورة الشراء والإيصال؟
 Is Purchase Receipt Required for Purchase Invoice Creation?,هل إيصال الشراء مطلوب لإنشاء فاتورة الشراء؟
 Is Query Report,هل هو تقرير استعلام
-Is Rate Adjustment Entry (Debit Note),هل هو قيد تسوية السعر (إشعار مدين)
-Is Recurring,هل هو متكرر
+Is Rate Adjustment Entry (Debit Note),إشعار خصم (تسوية سعر)
+Is Recurring,متكرر
 Is Recurring Additional Salary,هل هو راتب إضافي متكرر
 Is Recursive,هل هو متداخل
 Is Rejected,هل هو مرفوض
@@ -7726,8 +7722,8 @@ Item 2,صنف 2
 Item 3,صنف 3
 Item 4,صنف 4
 Item 5,صنف 5
-Item Alternative,بديل الصنف
-Item Attribute,سمة الصنف
+Item Alternative,الصنف البديل
+Item Attribute,خصائص الصنف
 Item Attribute Value,قيمة سمة الصنف
 Item Attribute Values,قيم سمة الصنف
 Item Balance (Simple),رصيد الصنف (بسيط)
@@ -7744,7 +7740,7 @@ Item Default,الافتراضي للصنف
 Item Defaults,الإعدادات الافتراضية للصنف
 Item Description,وصف الصنف
 Item Details,تفاصيل الصنف
-Item Group,مجموعة الأصناف
+Item Group,مجموعات الأصناف
 Item Group Defaults,الإعدادات الافتراضية لمجموعة الأصناف
 Item Group Name,اسم مجموعة الأصناف
 Item Group Tree,شجرة مجموعة الأصناف
@@ -7764,7 +7760,7 @@ Item Out of Stock,صنف نفد من المخزون
 Item Price,سعر الصنف
 Item Price Added for {0} in Price List {1},تمت إضافة سعر الصنف لـ {0} في قائمة الأسعار {1}
 Item Price Settings,إعدادات سعر الصنف
-Item Price Stock,سعر مخزون الصنف
+Item Price Stock,أسعار الأصناف بالمخزون
 Item Price added for {0} in Price List {1},تمت إضافة سعر الصنف لـ {0} في قائمة الأسعار {1}
 "Item Price appears multiple times based on Price List, Supplier/Customer, Currency, Item, Batch, UOM, Qty, and Dates.",يظهر سعر الصنف عدة مرات بناءً على قائمة الأسعار، المورد/العميل، العملة، الصنف، الدفعة، وحدة القياس، الكمية، والتواريخ.
 Item Price updated for {0} in Price List {1},تم تحديث سعر الصنف لـ {0} في قائمة الأسعار {1}
@@ -7789,8 +7785,8 @@ Item Type,نوع الصنف
 Item UOM,وحدة قياس الصنف
 Item Variant,متغير الصنف
 Item Variant Attribute,سمة متغير الصنف
-Item Variant Details,تفاصيل متغير الصنف
-Item Variant Settings,إعدادات متغير الصنف
+Item Variant Details,تفاصيل متغيرات الصنف
+Item Variant Settings,إعدادات متغيرات الصنف
 Item Variant {0} already exists with same attributes,متغير الصنف {0} موجود بالفعل بنفس السمات
 Item Variants updated,تم تحديث متغيرات الصنف
 Item Warehouse based reposting has been enabled.,تم تمكين إعادة الترحيل بناءً على مخزن الصنف.
@@ -7845,9 +7841,9 @@ Item {0}: Ordered qty {1} cannot be less than minimum order qty {2} (defined in 
 Item {0}: {1} qty produced.,الصنف {0}: تم إنتاج كمية {1}.
 Item {} does not exist.,الصنف {} غير موجود.
 Item-wise Price List Rate,سعر قائمة الأسعار حسب الصنف
-Item-wise Purchase History,سجل المشتريات حسب الصنف
+Item-wise Purchase History,سجل مشتريات الصنف
 Item-wise Purchase Register,سجل المشتريات حسب الصنف
-Item-wise Sales History,سجل المبيعات حسب الصنف
+Item-wise Sales History,سجل مبيعات الصنف
 Item-wise Sales Register,سجل المبيعات حسب الصنف
 Item/Item Code required to get Item Tax Template.,الصنف/رمز الصنف مطلوب للحصول على قالب ضريبة الصنف.
 Item: {0} does not exist in the system,الصنف: {0} غير موجود في النظام
@@ -7856,7 +7852,7 @@ Items & Pricing,الأصناف والتسعير
 Items Catalogue,كتالوج الأصناف
 Items Filter,فلتر الأصناف
 Items Required,الأصناف المطلوبة
-Items To Be Requested,الأصناف المراد طلبها
+Items To Be Requested,الأصناف المطلوب طلبها
 Items and Pricing,الأصناف والتسعير
 Items cannot be updated as Subcontracting Inward Order(s) exist against this Subcontracted Sales Order.,لا يمكن تحديث الأصناف لوجود أمر (أوامر) إدخال مقاولة من الباطن مقابل طلبية مبيعات المقاولة من الباطن هذا.
 Items cannot be updated as Subcontracting Order is created against the Purchase Order {0}.,لا يمكن تحديث الأصناف لأنه تم إنشاء أمر مقاولة من الباطن مقابل أمر الشراء {0}.
@@ -7870,7 +7866,7 @@ Items to Reserve,أصناف للحجز
 Items under this warehouse will be suggested,سيتم اقتراح الأصناف تحت هذا المخزن
 Items {0} do not exist in the Item master.,الأصناف {0} غير موجودة في ملف الأصناف.
 Itemwise Discount,خصم حسب الصنف
-Itemwise Recommended Reorder Level,مستوى إعادة الطلب الموصى به حسب الصنف
+Itemwise Recommended Reorder Level,حد إعادة الطلب الموصى به لكل صنف
 JAN,يناير
 JS,JS
 JS Message,رسالة JS
@@ -7883,14 +7879,14 @@ JavaScript Format: frappe.query_reports['REPORTNAME'] = {},تنسيق جافا �
 Javascript,جافا سكريبت
 Javascript is disabled on your browser,جافا سكريبت معطلة في متصفحك
 Jinja,Jinja
-Job Applicant,طالب وظيفة
+Job Applicant,المتقدم للوظيفة
 Job Applicant Source,مصدر طالب الوظيفة
 Job Applicant {0} created successfully.,تم إنشاء طالب الوظيفة {0} بنجاح.
 Job Applicants are not allowed to appear twice for the same Interview round. Interview {0} already scheduled for Job Applicant {1},لا يُسمح لطالبي الوظائف بالظهور مرتين لنفس جولة المقابلة. تمت جدولة المقابلة {0} بالفعل لطالب الوظيفة {1}
 Job Application,طلب وظيفة
 Job Application Route,مسار طلب الوظيفة
 Job Capacity,سعة العمل
-Job Card,بطاقة عمل
+Job Card,بطاقة تشغيل
 Job Card Analysis,تحليل بطاقة العمل
 Job Card Item,صنف بطاقة العمل
 Job Card Operation,عملية بطاقة العمل
@@ -7907,19 +7903,19 @@ Job ID,معرف الوظيفة
 Job Id,معرف الوظيفة
 Job Info,معلومات الوظيفة
 Job Name,اسم الوظيفة
-Job Offer,عرض عمل
+Job Offer,عرض توظيف
 Job Offer Term,شرط عرض العمل
-Job Offer Term Template,قالب شرط عرض العمل
+Job Offer Term Template,قالب شروط عرض التوظيف
 Job Offer Terms,شروط عرض العمل
 Job Offer status,حالة عرض العمل
 Job Offer: {0} is already for Job Applicant: {1},عرض العمل: {0} موجود بالفعل لطالب الوظيفة: {1}
 Job Opening,وظيفة شاغرة
 Job Opening Associated,وظيفة شاغرة مرتبطة
-Job Opening Template,قالب وظيفة شاغرة
+Job Opening Template,قالب الوظيفة الشاغرة
 Job Openings,وظائف شاغرة
 Job Openings for the designation {0} are already open or the hiring is complete as per the Staffing Plan {1},الوظائف الشاغرة للمسمى الوظيفي {0} مفتوحة بالفعل أو اكتمل التوظيف وفقًا لخطة التوظيف {1}
 Job Paused,وظيفة متوقفة مؤقتاً
-Job Requisition,طلب توظيف
+Job Requisition,طلب استحداث وظيفة
 Job Requisition {0} has been associated with Job Opening {1},تم ربط طلب التوظيف {0} بالوظيفة الشاغرة {1}
 Job Started,بدأت الوظيفة
 Job Status,حالة الوظيفة
@@ -7963,7 +7959,7 @@ July,يوليو
 Jump to field,الانتقال إلى حقل
 June,يونيو
 K,ك
-KRA,مجال المسؤولية الرئيسي (KRA)
+KRA,مجالات النتائج الرئيسية
 KRA Evaluation Method,طريقة تقييم مجال المسؤولية الرئيسي
 KRA updated for all child goals.,تم تحديث مجال المسؤولية الرئيسي لجميع الأهداف الفرعية.
 KRA vs Goals,مجال المسؤولية الرئيسي مقابل الأهداف
@@ -8054,7 +8050,7 @@ Landed Cost Purchase Receipt,إيصال شراء التكلفة الإضافية
 Landed Cost Report,تقرير التكلفة الإضافية
 Landed Cost Taxes and Charges,ضرائب ورسوم التكلفة الإضافية
 Landed Cost Vendor Invoice,فاتورة مورد التكلفة الإضافية
-Landed Cost Voucher,سند التكلفة الإضافية
+Landed Cost Voucher,مستند التكاليف الإضافية على المخزون
 Landed Cost Voucher Amount,مبلغ سند التكلفة الإضافية
 Landing Page,الصفحة المقصودة
 Landscape,أفقي
@@ -8160,7 +8156,7 @@ Learn more,اعرف المزيد
 Leave,إجازة
 Leave Adjustment,تسوية الإجازات
 Leave Adjustment for this allocation already exists: {0}. Please amend existing adjustment.,تسوية الإجازة لهذا التخصيص موجودة بالفعل: {0}. يرجى تعديل التسوية الحالية.
-Leave Allocation,تخصيص الإجازات
+Leave Allocation,تخصيص رصيد إجازة
 Leave Allocation Exists,تخصيص الإجازة موجود
 Leave Allocations,تخصيصات الإجازات
 Leave Application,طلب إجازة
@@ -8172,7 +8168,7 @@ Leave Approver Mandatory In Leave Application,معتمد الإجازة إلزا
 Leave Approver Name,اسم معتمد الإجازة
 Leave Balance,رصيد الإجازات
 Leave Balance Before Application,رصيد الإجازة قبل الطلب
-Leave Block List,قائمة حظر الإجازات
+Leave Block List,قائمة فترات حظر الإجازات
 Leave Block List Allow,السماح بقائمة حظر الإجازات
 Leave Block List Allowed,مسموح بقائمة حظر الإجازات
 Leave Block List Date,تاريخ قائمة حظر الإجازات
@@ -8182,15 +8178,15 @@ Leave Blocked,إجازة محظورة
 Leave Control Panel,لوحة تحكم الإجازات
 Leave Details,تفاصيل الإجازة
 Leave Encashed?,هل تم صرف الإجازة نقدًا؟
-Leave Encashment,صرف الإجازة نقدًا
+Leave Encashment,صرف مقابل رصيد الإجازات
 Leave Encashment Amount Per Day,مبلغ صرف الإجازة نقدًا لليوم
 Leave History,سجل الإجازات
 Leave Ledger,دفتر أستاذ الإجازات
-Leave Ledger Entry,قيد دفتر أستاذ الإجازات
+Leave Ledger Entry,قيد دفتر الإجازات
 "Leave Ledger Entry's To date needs to be after From date. Currently, From Date is {0} and To Date is {1}",يجب أن يكون تاريخ 'إلى' لقيد دفتر أستاذ الإجازات بعد تاريخ 'من'. حاليًا، تاريخ 'من' هو {0} وتاريخ 'إلى' هو {1}
-Leave Period,فترة الإجازة
+Leave Period,فترة الإجازات
 Leave Policy,سياسة الإجازات
-Leave Policy Assignment,تعيين سياسة الإجازات
+Leave Policy Assignment,تخصيص سياسة الإجازات
 Leave Policy Assignment Overlap,تداخل في تعيين سياسة الإجازات
 Leave Policy Detail,تفاصيل سياسة الإجازات
 Leave Policy Details,تفاصيل سياسة الإجازات
@@ -8483,7 +8479,7 @@ Lower Deduction Certificate,شهادة خصم أقل
 Lower Income,دخل أقل
 Lower Range,الحد الأدنى للنطاق
 Loyalty Amount,مبلغ الولاء
-Loyalty Point Entry,قيد نقطة الولاء
+Loyalty Point Entry,قيد نقاط الولاء
 Loyalty Point Entry Redemption,استرداد قيد نقطة الولاء
 Loyalty Points,نقاط الولاء
 Loyalty Points Redemption,استرداد نقاط الولاء
@@ -8731,7 +8727,7 @@ Material Requests for which Supplier Quotations are not created,طلبات ال�
 Material Requirements Planning,تخطيط متطلبات المواد (MRP)
 Material Requirements Planning Report,تقرير تخطيط متطلبات المواد
 Material Returned from WIP,مواد مرتجعة من الأعمال تحت التنفيذ
-Material Transfer,نقل مواد
+Material Transfer,تحويل مواد
 Material Transfer (In Transit),نقل مواد (قيد النقل)
 Material Transfer for Manufacture,نقل مواد للتصنيع
 Material Transferred,مواد منقولة
@@ -10013,13 +10009,13 @@ Opportunities,الفرص
 Opportunities by Campaign,الفرص حسب الحملة
 Opportunities by Medium,الفرص حسب الوسيط
 Opportunities by Source,الفرص حسب المصدر
-Opportunity,فرصة
+Opportunity,فرصة بيع
 Opportunity Amount,مبلغ الفرصة
 Opportunity Amount (Company Currency),مبلغ الفرصة (عملة الشركة)
 Opportunity Date,تاريخ الفرصة
 Opportunity From,الفرصة من
 Opportunity Item,صنف الفرصة
-Opportunity Lost Reason,سبب ضياع الفرصة
+Opportunity Lost Reason,سبب خسارة الفرصة
 Opportunity Lost Reason Detail,تفاصيل سبب ضياع الفرصة
 Opportunity Owner,مالك الفرصة
 Opportunity Source,مصدر الفرصة
@@ -10149,13 +10145,13 @@ Overlapping conditions found between:,تم العثور على شروط متدا
 Overproduction Percentage For Sales Order,نسبة الإنتاج الزائد لطلبية المبيعات
 Overproduction Percentage For Work Order,نسبة الإنتاج الزائد لأمر العمل
 Overproduction for Sales and Work Order,الإنتاج الزائد لطلبية المبيعات وأمر العمل
-Overtime,عمل إضافي
+Overtime,العمل الإضافي
 Overtime Amount Calculation,حساب مبلغ العمل الإضافي
 Overtime Details,تفاصيل العمل الإضافي
 Overtime Duration,مدة العمل الإضافي
 Overtime Duration for {0} is greater than Maximum Overtime Hours Allowed,مدة العمل الإضافي لـ {0} أكبر من الحد الأقصى لساعات العمل الإضافي المسموح بها
 Overtime Salary Component,مكون راتب العمل الإضافي
-Overtime Slip,قسيمة عمل إضافي
+Overtime Slip,كشف ساعات العمل الإضافي
 Overtime Slip Creation Error for {0},خطأ في إنشاء قسيمة العمل الإضافي لـ {0}
 Overtime Slip Creation Failed,فشل إنشاء قسيمة العمل الإضافي
 Overtime Slip Step,خطوة قسيمة العمل الإضافي
@@ -10203,7 +10199,7 @@ PMO-,PMO-
 PO Supplied Item,صنف مورد بأمر شراء
 PO-JOB.#####,PO-JOB.#####
 POP3 OAuth authentication failed for Email Account {0},فشلت مصادقة POP3 OAuth لحساب البريد الإلكتروني {0}
-POS,نقاط البيع (POS)
+POS,نقاط البيع
 POS Additional Fields,الحقول الإضافية لنقاط البيع
 POS Closed,تم إغلاق نقطة البيع
 POS Closing Entry,قيد إغلاق نقاط البيع
@@ -10213,7 +10209,7 @@ POS Closing Failed,فشل إغلاق نقطة البيع
 POS Closing failed while running in a background process. You can resolve the {0} and retry the process again.,فشل إغلاق نقطة البيع أثناء التشغيل في عملية خلفية. يمكنك حل {0} وإعادة المحاولة مرة أخرى.
 POS Customer Group,مجموعة عملاء نقاط البيع
 POS Field,حقل نقاط البيع
-POS Invoice,فاتورة نقاط البيع
+POS Invoice,فاتورة نقطة بيع
 POS Invoice Item,صنف فاتورة نقاط البيع
 POS Invoice Merge Log,سجل دمج فواتير نقاط البيع
 POS Invoice Reference,مرجع فاتورة نقاط البيع
@@ -10226,7 +10222,7 @@ POS Invoices can't be added when Sales Invoice is enabled,لا يمكن إضاف
 POS Invoices will be consolidated in a background process,سيتم تجميع فواتير نقاط البيع في عملية خلفية
 POS Invoices will be unconsolidated in a background process,سيتم إلغاء تجميع فواتير نقاط البيع في عملية خلفية
 POS Item Group,مجموعة أصناف نقاط البيع
-POS Opening Entry,قيد افتتاحي لنقاط البيع
+POS Opening Entry,قيد افتتاح نقاط البيع
 POS Opening Entry - {0} is outdated. Please close the POS and create a new POS Opening Entry.,القيد الافتتاحي لنقاط البيع - {0} قديم. يرجى إغلاق نقطة البيع وإنشاء قيد افتتاحي جديد لنقاط البيع.
 POS Opening Entry Cancellation Error,خطأ في إلغاء القيد الافتتاحي لنقاط البيع
 POS Opening Entry Cancelled,تم إلغاء القيد الافتتاحي لنقاط البيع
@@ -10282,7 +10278,7 @@ Packed Items,الأصناف المعبأة
 Packed Items cannot be transferred internally,لا يمكن نقل الأصناف المعبأة داخليًا
 Packed Qty,الكمية المعبأة
 Packing List,قائمة التعبئة
-Packing Slip,إشعار التعبئة
+Packing Slip,بيان تعبئة
 Packing Slip Item,صنف إشعار التعبئة
 Packing Slip(s) cancelled,تم إلغاء إشعار (إشعارات) التعبئة
 Packing Unit,وحدة التعبئة
@@ -10477,7 +10473,7 @@ Pause,إيقاف مؤقت
 Pause Job,إيقاف الوظيفة مؤقتًا
 Pause SLA On Status,إيقاف اتفاقية مستوى الخدمة (SLA) مؤقتًا عند الحالة
 Paused,متوقف مؤقتًا
-Pay,دفع
+Pay,سداد
 Pay Details,تفاصيل الدفع
 Pay Rate Multipliers,مضاعفات معدل الدفع
 Pay To / Recd From,الدفع إلى / الاستلام من
@@ -10490,7 +10486,7 @@ Payable Account is mandatory to submit an Expense Claim,حساب الذمم ال
 Payables,الذمم الدائنة
 Payer Settings,إعدادات الدافع
 Payload Count,عدد الحمولات
-Payment,الدفع
+Payment,دفعة
 Payment Account,حساب الدفع
 Payment Account is mandatory,حساب الدفع إلزامي
 Payment Amount,مبلغ الدفع
@@ -10510,7 +10506,7 @@ Payment Document Type,نوع مستند الدفع
 Payment Due Date,تاريخ استحقاق الدفع
 Payment Entries,قيود الدفع
 Payment Entries {0} are un-linked,قيود الدفع {0} غير مرتبطة
-Payment Entry,سند مالي
+Payment Entry,قيد دفع
 Payment Entry Deduction,استقطاع السند المالي
 Payment Entry Reference,مرجع السند المالي
 Payment Entry already exists,السند المالي موجود بالفعل
@@ -10528,18 +10524,18 @@ Payment Gateways,بوابات الدفع
 Payment Integration,تكامل الدفع
 Payment Ledger,دفتر أستاذ الدفع
 Payment Ledger Balance,رصيد دفتر أستاذ الدفع
-Payment Ledger Entry,قيد دفتر أستاذ الدفع
+Payment Ledger Entry,قيد دفتر المدفوعات
 Payment Limit,حد الدفع
 Payment Method,طريقة الدفع
 Payment Methods,طرق الدفع
 Payment Mode,وضع الدفع
 Payment Options,خيارات الدفع
-Payment Order,أمر الدفع
+Payment Order,أمر دفع
 Payment Order Reference,مرجع أمر الدفع
 Payment Order Status,حالة أمر الدفع
 Payment Order Type,نوع أمر الدفع
 Payment Ordered,تم طلب الدفع
-Payment Period Based On Invoice Date,فترة الدفع بناءً على تاريخ الفاتورة
+Payment Period Based On Invoice Date,فترة السداد بناءً على تاريخ الفاتورة
 Payment Plan,خطة الدفع
 Payment Receipt Note,إيصال استلام الدفع
 Payment Received,الدفعة المستلمة
@@ -10551,7 +10547,7 @@ Payment Reconciliation Payment,دفعة تسوية المدفوعات
 Payment Reconciliation Settings,إعدادات تسوية المدفوعات
 Payment Reference,مرجع الدفع
 Payment References,مراجع الدفع
-Payment Request,طلب الدفع
+Payment Request,طلب دفع
 Payment Request Outstanding,طلب الدفع غير المسدد
 Payment Request Type,نوع طلب الدفع
 Payment Request created from Sales Order or Purchase Order will be in Draft status. When disabled document will be in unsaved state.,طلب الدفع الذي تم إنشاؤه من طلبية المبيعات أو أمر الشراء سيكون في حالة مسودة. عند التعطيل، سيكون المستند في حالة غير محفوظة.
@@ -10565,7 +10561,7 @@ Payment Schedule based Payment Requests cannot be created because a Payment Entr
 Payment Schedules,جداول الدفع
 Payment Status,حالة الدفع
 Payment Success,نجاح الدفع
-Payment Term,شرط الدفع
+Payment Term,شرط دفع
 Payment Term Name,اسم شرط الدفع
 Payment Term Outstanding,شرط الدفع غير المسدد
 Payment Terms,شروط الدفع
@@ -10642,7 +10638,7 @@ Pending Qty,الكمية المعلقة
 Pending Quantity,الكمية المعلقة
 Pending Questionnaires,استبيانات معلقة
 Pending Review,في انتظار المراجعة
-Pending SO Items For Purchase Request,أصناف طلبيات المبيعات المعلقة لطلب الشراء
+Pending SO Items For Purchase Request,أصناف طلبيات المبيعات المعلّقة لطلب الشراء
 Pending Verification,في انتظار التحقق
 Pending Work Order,أمر عمل معلق
 Pending activities for today,الأنشطة المعلقة لليوم
@@ -10744,7 +10740,7 @@ Phone No.,رقم الهاتف
 Phone Number,رقم الهاتف
 Phone Number {0} set in field {1} is not valid.,رقم الهاتف {0} المعين في الحقل {1} غير صالح.
 Pick Columns,اختيار الأعمدة
-Pick List,قائمة الالتقاط
+Pick List,قائمة الانتقاء
 Pick List Incomplete,قائمة الالتقاط غير مكتملة
 Pick List Item,صنف قائمة الالتقاط
 Pick Manually,الالتقاط يدويًا
@@ -11366,7 +11362,7 @@ Price,السعر
 Price ({0}),السعر ({0})
 Price Discount Scheme,مخطط خصم السعر
 Price Discount Slabs,شرائح خصم السعر
-Price List,قائمة الأسعار
+Price List,قوائم الأسعار
 Price List Country,دولة قائمة الأسعار
 Price List Currency,عملة قائمة الأسعار
 Price List Currency not selected,لم يتم تحديد عملة قائمة الأسعار
@@ -11555,7 +11551,7 @@ Production Plan Summary,ملخص خطة الإنتاج
 Production Planning Report,تقرير تخطيط الإنتاج
 Products,المنتجات
 Prof,أستاذ
-Professional Tax Deductions,خصومات ضريبة المهن
+Professional Tax Deductions,خصومات الضريبة المهنية
 Proficiency,الكفاءة
 Profile,الملف الشخصي
 Profile Picture,صورة ملف التعريف
@@ -11610,7 +11606,7 @@ Projects User,مستخدم المشاريع
 Promotion,الترقية
 Promotion Date,تاريخ الترقية
 Promotional,ترويجي
-Promotional Scheme,المخطط الترويجي
+Promotional Scheme,الخطة الترويجية
 Promotional Scheme Id,معرف المخطط الترويجي
 Promotional Scheme Price Discount,خصم سعر المخطط الترويجي
 Promotional Scheme Product Discount,خصم منتج المخطط الترويجي
@@ -11680,19 +11676,19 @@ Purchase Expense,مصروفات الشراء
 Purchase Expense Account,حساب مصروفات الشراء
 Purchase Expense Contra Account,الحساب المقابل لمصروفات الشراء
 Purchase Expense for Item {0},مصروفات الشراء للصنف {0}
-Purchase Invoice,فاتورة المشتريات
+Purchase Invoice,فاتورة مشتريات
 Purchase Invoice Advance,دفعة مقدمة لفاتورة المشتريات
 Purchase Invoice Item,صنف فاتورة المشتريات
-Purchase Invoice Trends,اتجاهات فاتورة المشتريات
+Purchase Invoice Trends,التحليل الشهري لفواتير المشتريات
 Purchase Invoice cannot be made against an existing asset {0},لا يمكن إنشاء فاتورة مشتريات مقابل أصل حالي {0}
 Purchase Invoice {0} is already submitted,فاتورة المشتريات {0} مرسلة بالفعل
 Purchase Invoices,فواتير المشتريات
 Purchase Manager,مدير المشتريات
 Purchase Master Manager,مدير البيانات الأساسية للمشتريات
-Purchase Order,أمر الشراء
+Purchase Order,أمر شراء
 Purchase Order Amount,مبلغ أمر الشراء
 Purchase Order Amount(Company Currency),مبلغ أمر الشراء (عملة الشركة)
-Purchase Order Analysis,تحليل أمر الشراء
+Purchase Order Analysis,تحليل أوامر الشراء
 Purchase Order Date,تاريخ أمر الشراء
 Purchase Order Item,صنف أمر الشراء
 Purchase Order Item Supplied,صنف أمر الشراء المورد
@@ -11701,7 +11697,7 @@ Purchase Order Items not received on time,أصناف أمر الشراء الت�
 Purchase Order Pricing Rule,قاعدة تسعير أمر الشراء
 Purchase Order Required,أمر الشراء مطلوب
 Purchase Order Required for item {},أمر الشراء مطلوب للصنف {}
-Purchase Order Trends,اتجاهات أمر الشراء
+Purchase Order Trends,التحليل الشهري لأوامر الشراء
 Purchase Order already created for all Sales Order items,تم إنشاء أمر شراء بالفعل لجميع أصناف طلبية المبيعات
 Purchase Order number required for Item {0},رقم أمر الشراء مطلوب للصنف {0}
 Purchase Order {0} created,تم إنشاء أمر الشراء {0}
@@ -11714,7 +11710,7 @@ Purchase Orders to Bill,أوامر الشراء المراد فوترتها
 Purchase Orders to Receive,أوامر الشراء المراد استلامها
 Purchase Orders {0} are un-linked,أوامر الشراء {0} غير مرتبطة
 Purchase Price List,قائمة أسعار الشراء
-Purchase Receipt,إيصال استلام المشتريات
+Purchase Receipt,إذن استلام مشتريات
 Purchase Receipt (Draft) will be auto-created on submission of Subcontracting Receipt.,سيتم إنشاء إيصال استلام المشتريات (مسودة) تلقائيًا عند إرسال إيصال استلام التعاقد من الباطن.
 Purchase Receipt Detail,تفاصيل إيصال استلام المشتريات
 Purchase Receipt Item,صنف إيصال استلام المشتريات
@@ -11722,7 +11718,7 @@ Purchase Receipt Item Supplied,صنف إيصال استلام المشتريات
 Purchase Receipt No,رقم إيصال استلام المشتريات
 Purchase Receipt Required,إيصال استلام المشتريات مطلوب
 Purchase Receipt Required for item {},إيصال استلام المشتريات مطلوب للصنف {}
-Purchase Receipt Trends,اتجاهات إيصال استلام المشتريات
+Purchase Receipt Trends,التحليل الشهري لإذون استلام المشتريات
 Purchase Receipt doesn't have any Item for which Retain Sample is enabled.,"إيصال استلام المشتريات لا يحتوي على أي صنف تم تمكين ""الاحتفاظ بالعينة"" له."
 Purchase Receipt {0} created.,تم إنشاء إيصال استلام المشتريات {0}.
 Purchase Receipt {0} is not submitted,إيصال استلام المشتريات {0} غير مرسل
@@ -11745,7 +11741,7 @@ Purple,أرجواني
 Purpose,الغرض
 Purpose & Amount,الغرض والمبلغ
 Purpose must be one of {0},يجب أن يكون الغرض واحدًا من {0}
-Purpose of Travel,الغرض من السفر
+Purpose of Travel,غرض السفر
 Purposes,الأغراض
 Purposes Required,الأغراض المطلوبة
 Push Notification Settings,إعدادات إشعارات الدفع (Push)
@@ -11821,7 +11817,7 @@ Quality Inspection Reading,قراءة فحص الجودة
 Quality Inspection Required,فحص الجودة مطلوب
 Quality Inspection Settings,إعدادات فحص الجودة
 Quality Inspection Summary,ملخص فحص الجودة
-Quality Inspection Template,قالب فحص الجودة
+Quality Inspection Template,نموذج فحص الجودة
 Quality Inspection Template Name,اسم قالب فحص الجودة
 Quality Inspection is required for the item {0} before completing the job card {1},فحص الجودة مطلوب للصنف {0} قبل إكمال بطاقة العمل {1}
 Quality Inspection {0} is not submitted for the item: {1},فحص الجودة {0} غير مرسل للصنف: {1}
@@ -11902,18 +11898,18 @@ Quick Links,روابط سريعة
 Quick List Filter,عامل تصفية القائمة السريعة
 Quick Lists,قوائم سريعة
 Quick Ratio,نسبة السيولة السريعة
-Quick Stock Balance,رصيد المخزون السريع
+Quick Stock Balance,عرض سريع للأرصدة
 Quintal,قنطار
 Quot Count,عدد عروض الأسعار
 Quot/Lead %,نسبة عرض السعر/العميل المحتمل
-Quotation,عرض السعر
+Quotation,عرض سعر
 Quotation Amount,مبلغ عرض السعر
 Quotation Item,صنف عرض السعر
 Quotation Lost Reason,سبب ضياع عرض السعر
 Quotation Lost Reason Detail,تفاصيل سبب ضياع عرض السعر
 Quotation Number,رقم عرض السعر
 Quotation To,عرض السعر إلى
-Quotation Trends,اتجاهات عرض السعر
+Quotation Trends,التحليل الشهري لعروض الأسعار
 Quotation {0} is cancelled,عرض السعر {0} ملغى
 Quotation {0} not of type {1},عرض السعر {0} ليس من النوع {1}
 Quotations,عروض الأسعار
@@ -12056,7 +12052,7 @@ Receivable Account,حساب مدين
 Receivable/Payable Account,Receivable/Payable Accoun
 Receivable/Payable Account: {0} doesn't belong to company {1},Receivable/Payable Account: {0} doesn't belong to company {1}
 Receivables,المستحقات للغير (مدينة)
-Receive,تسلم
+Receive,سند قبض
 Receive from Customer,Receive from Customer
 Received,تلقى
 Received Amount,المبلغ الوارد
@@ -12119,7 +12115,7 @@ Recover Cost,استرداد التكلفة
 Recoverable Standard Rated expenses should not be set when Reverse Charge Applicable is Y,Recoverable Standard Rated expenses should not be set when Reverse Charge Applicable is Y
 Recreate Stock Ledgers,Recreate Stock Ledgers
 Recruitment,التوظيف
-Recruitment Analytics,التوظيف التحليلات
+Recruitment Analytics,تحليلات التوظيف
 Recurse Every (As Per Transaction UOM),Recurse Every (As Per Transaction UOM)
 Recurse Over Qty cannot be less than 0,Recurse Over Qty cannot be less than 0
 Recursive Discounts with Mixed condition is not supported by the system,Recursive Discounts with Mixed condition is not supported by the system
@@ -12259,7 +12255,7 @@ Remaining,المتبقية
 Remaining Amount,Remaining Amoun
 Remaining Balance,الرصيد المتبقي
 Remaining Benefits (Yearly),الفوائد المتبقية (سنوية)
-Remark,كلام
+Remark,ملاحظات
 Remarks,ملاحظات
 Remarks Column Length,Remarks Column Length
 Remarks:,ملاحظات:
@@ -12322,7 +12318,7 @@ Repair Purchase Invoices,فواتير مشتريات الإصلاح
 Repair Status,حالة الإصلاح
 Repay From Salary,سداد من الراتب
 Repay From Salary can be selected only for term loans,يمكن تحديد السداد من الراتب فقط للقروض لأجل
-Repay Unclaimed Amount from Salary,سداد المبلغ غير المطالب به من الراتب
+Repay Unclaimed Amount from Salary,خصم المبلغ غير المصروف من المرتب تلقائيًا
 Repeat,تكرار
 Repeat Customer Revenue,إيرادات العملاء المتكررين
 Repeat Customers,العملاء المتكررون
@@ -12402,7 +12398,7 @@ Repost Accounting Ledger Items,أصناف إعادة ترحيل دفتر الأ�
 Repost Accounting Ledger Settings,إعدادات إعادة ترحيل دفتر الأستاذ المحاسبي
 Repost Allowed Types,الأنواع المسموح بإعادة ترحيلها
 Repost Error Log,سجل أخطاء إعادة الترحيل
-Repost Item Valuation,إعادة ترحيل تقييم الصنف
+Repost Item Valuation,إعادة احتساب تقييم الأصناف
 Repost Item Valuation restarted for selected failed records.,تمت إعادة تشغيل إعادة ترحيل تقييم الصنف للسجلات الفاشلة المحددة.
 Repost Only Accounting Ledgers,إعادة ترحيل دفاتر الأستاذ المحاسبية فقط
 Repost Payment Ledger,إعادة ترحيل دفتر أستاذ الدفع
@@ -12461,8 +12457,8 @@ Request for Raw Materials,طلب مواد خام
 Requested,مطلوب
 Requested By,مطلوب بواسطة
 Requested By (Name),مطلوب بواسطة (الاسم)
-Requested Items To Be Transferred,الأصناف المطلوبة المراد نقلها
-Requested Items to Order and Receive,الأصناف المطلوبة للطلب والاستلام
+Requested Items To Be Transferred,الأصناف المطلوب تحويلها
+Requested Items to Order and Receive,الأصناف المطلوب طلبها واستلامها
 Requested Numbers,الأرقام المطلوبة
 Requested Qty,الكمية المطلوبة
 "Requested Qty: Quantity requested for purchase, but not ordered.",الكمية المطلوبة: الكمية المطلوبة للشراء، ولكن لم يتم طلبها.
@@ -12727,7 +12723,7 @@ Root Type is mandatory,نوع الجذر إلزامي
 Root cannot be edited.,لا يمكن تعديل الجذر.
 Root cannot have a parent cost center,لا يمكن أن يكون للجذر مركز تكلفة أصلي
 Root {0} cannot be deleted,لا يمكن حذف الجذر {0}
-Roster,قائمة المناوبات
+Roster,جدول المناوبات
 Roster Color,لون قائمة المناوبات
 Round Free Qty,تقريب الكمية المجانية
 Round Name,اسم الجولة
@@ -12757,7 +12753,7 @@ Route Redirects,إعادة توجيه المسار
 Route to the custom Job Application Webform,المسار إلى نموذج الويب المخصص لطلب الوظيفة
 "Route: Example ""/app""","المسار: مثال \""/app\"""
 "Route: Example ""/desk""","المسار: مثال \""/desk\"""
-Routing,توجيه
+Routing,مسار التصنيع
 Routing Name,اسم التوجيه
 Row,صف
 Row #,صف #
@@ -13151,8 +13147,7 @@ SWIFT Number,رقم SWIFT
 SWIFT number,رقم SWIFT
 Safety Stock,مخزون الأمان
 Salary,الراتب
-Salary Component,مكون الراتب
-Salary Component,مكون الراتب
+Salary Component,مكوّن الراتب
 Salary Component Account,حساب مكون الراتب
 Salary Component Based,بناءً على مكون الراتب
 Salary Component Type,نوع مكون الراتب
@@ -13171,7 +13166,7 @@ Salary Payments Based On Payment Mode,مدفوعات الرواتب بناءً �
 Salary Payments via ECS,مدفوعات الرواتب عبر نظام المقاصة الإلكتروني (ECS)
 Salary Range,نطاق الراتب
 Salary Register,سجل الرواتب
-Salary Slip,قسيمة الراتب
+Salary Slip,قسيمة راتب
 Salary Slip Based on Timesheet,قسيمة الراتب بناءً على سجل الوقت
 Salary Slip ID,معرف قسيمة الراتب
 Salary Slip Leave,إجازة قسيمة الراتب
@@ -13201,7 +13196,7 @@ Salary Structure must be submitted before submission of {0},يجب إرسال ه
 Salary Structure not assigned for employee {0} for date {1},لم يتم تعيين هيكل راتب للموظف {0} للتاريخ {1}
 Salary Structure {0} does not belong to company {1},هيكل الراتب {0} لا ينتمي إلى الشركة {1}
 Salary Structures updated successfully,تم تحديث هياكل الرواتب بنجاح
-Salary Withholding,حجب الراتب
+Salary Withholding,حجز مبلغ من الراتب
 Salary Withholding Cycle,دورة حجب الراتب
 Salary Withholding {0} already exists for employee {1} for the selected period,حجب الراتب {0} موجود بالفعل للموظف {1} للفترة المحددة
 "Salary already processed for period between {0} and {1}, Leave application period cannot be between this date range.",تمت معالجة الراتب بالفعل للفترة بين {0} و {1}، لا يمكن أن تكون فترة طلب الإجازة بين هذا النطاق الزمني.
@@ -13217,9 +13212,9 @@ Sales Defaults,افتراضيات المبيعات
 Sales Expenses,مصروفات المبيعات
 Sales Forecast,توقعات المبيعات
 Sales Forecast Item,صنف توقعات المبيعات
-Sales Funnel,مسار المبيعات (Sales Funnel)
+Sales Funnel,قمع المبيعات
 Sales Incoming Rate,السعر الوارد للمبيعات
-Sales Invoice,فاتورة المبيعات
+Sales Invoice,فاتورة مبيعات
 Sales Invoice Advance,دفعة مقدمة لفاتورة المبيعات
 Sales Invoice Item,صنف فاتورة المبيعات
 Sales Invoice No,رقم فاتورة المبيعات
@@ -13227,7 +13222,7 @@ Sales Invoice Payment,دفع فاتورة المبيعات
 Sales Invoice Reference,مرجع فاتورة المبيعات
 Sales Invoice Timesheet,سجل وقت فاتورة المبيعات
 Sales Invoice Transactions,معاملات فاتورة المبيعات
-Sales Invoice Trends,اتجاهات فاتورة المبيعات
+Sales Invoice Trends,التحليل الشهري لفواتير المبيعات
 Sales Invoice does not have Payments,فاتورة المبيعات لا تحتوي على مدفوعات
 Sales Invoice is already consolidated,فاتورة المبيعات مجمعة بالفعل
 Sales Invoice is not created using POS,لم يتم إنشاء فاتورة المبيعات باستخدام نقاط البيع
@@ -13242,15 +13237,15 @@ Sales Monthly History,السجل الشهري للمبيعات
 Sales Opportunities by Campaign,فرص المبيعات حسب الحملة
 Sales Opportunities by Medium,فرص المبيعات حسب الوسيط
 Sales Opportunities by Source,فرص المبيعات حسب المصدر
-Sales Order,طلبية المبيعات
-Sales Order Analysis,تحليل طلبية المبيعات
+Sales Order,أمر بيع
+Sales Order Analysis,تحليل طلبيات المبيعات
 Sales Order Date,تاريخ طلبية المبيعات
 Sales Order Item,صنف طلبية المبيعات
 Sales Order Packed Item,صنف طلبية المبيعات المعبأ
 Sales Order Reference,مرجع طلبية المبيعات
 Sales Order Schedule,جدول طلبية المبيعات
 Sales Order Status,حالة طلبية المبيعات
-Sales Order Trends,اتجاهات طلبية المبيعات
+Sales Order Trends,التحليل الشهري لطلبيات المبيعات
 Sales Order required for Item {0},طلبية المبيعات مطلوب للصنف {0}
 "Sales Order {0} already exists against Customer's Purchase Order {1}. To allow multiple Sales Orders, Enable {2} in {3}",طلبية المبيعات {0} موجود بالفعل مقابل أمر شراء العميل {1}. للسماح بطلبيات مبيعات متعددة، قم بتمكين {2} في {3}
 Sales Order {0} is not available for production,طلبية المبيعات {0} غير متاحة للإنتاج
@@ -13261,23 +13256,22 @@ Sales Orders,طلبيات المبيعات
 Sales Orders Required,طلبيات المبيعات مطلوبة
 Sales Orders to Bill,طلبيات المبيعات المراد فوترتها
 Sales Orders to Deliver,طلبيات المبيعات المراد تسليمها
-Sales Partner,شريك المبيعات
-Sales Partner,شريك المبيعات
+Sales Partner,شريك مبيعات
 Sales Partner Commission Summary,ملخص عمولة شريك المبيعات
 Sales Partner Item,صنف شريك المبيعات
 Sales Partner Name,اسم شريك المبيعات
 Sales Partner Target,هدف شريك المبيعات
-Sales Partner Target Variance Based On Item Group,تباين هدف شريك المبيعات بناءً على مجموعة الأصناف
+Sales Partner Target Variance Based On Item Group,انحراف هدف شريك المبيعات حسب مجموعة الأصناف
 Sales Partner Target Variance based on Item Group,تباين هدف شريك المبيعات بناءً على مجموعة الأصناف
 Sales Partner Transaction Summary,ملخص معاملات شريك المبيعات
 Sales Partner Type,نوع شريك المبيعات
 Sales Partners Commission,عمولة شركاء المبيعات
 Sales Payment Summary,ملخص مدفوعات المبيعات
-Sales Person,مندوب المبيعات
+Sales Person,مندوب مبيعات
 Sales Person <b>{0}</b> is disabled.,مندوب المبيعات <b>{0}</b> معطل.
 Sales Person Commission Summary,ملخص عمولة مندوب المبيعات
 Sales Person Name,اسم مندوب المبيعات
-Sales Person Target Variance Based On Item Group,تباين هدف مندوب المبيعات بناءً على مجموعة الأصناف
+Sales Person Target Variance Based On Item Group,انحراف هدف المندوب حسب مجموعة الأصناف
 Sales Person Targets,أهداف مندوب المبيعات
 Sales Person-wise Transaction Summary,ملخص المعاملات حسب مندوب المبيعات
 Sales Pipeline,مسار المبيعات
@@ -13771,7 +13765,7 @@ Serial / Batch Bundle,حزمة الرقم التسلسلي / الدفعة
 Serial / Batch Bundle Missing,حزمة الرقم التسلسلي / الدفعة مفقودة
 Serial / Batch No,الرقم التسلسلي / الدفعة
 Serial / Batch Nos,الأرقام التسلسلية / الدفعات
-Serial No,الرقم التسلسلي
+Serial No,رقم تسلسلي
 Serial No (In/Out),الرقم التسلسلي (الداخل/الخارج)
 Serial No / Batch,الرقم التسلسلي / الدفعة
 Serial No Already Assigned,الرقم التسلسلي معين بالفعل
@@ -13785,7 +13779,7 @@ Serial No Status,حالة الرقم التسلسلي
 Serial No Warranty Expiry,انتهاء ضمان الرقم التسلسلي
 Serial No and Batch,الرقم التسلسلي والدفعة
 Serial No and Batch Selector cannot be use when Use Serial / Batch Fields is enabled.,لا يمكن استخدام محدد الرقم التسلسلي والدفعة عند تمكين استخدام حقول الرقم التسلسلي / الدفعة.
-Serial No and Batch Traceability,تتبع الرقم التسلسلي والدفعة
+Serial No and Batch Traceability,تتبع الأرقام التسلسلية والتشغيلات
 Serial No is mandatory,الرقم التسلسلي إلزامي
 Serial No is mandatory for Item {0},الرقم التسلسلي إلزامي للصنف {0}
 Serial No {0} already exists,الرقم التسلسلي {0} موجود بالفعل
@@ -13811,7 +13805,7 @@ Serial Nos are created successfully,تم إنشاء الأرقام التسلس�
 Serial Nos {0} are already Delivered. You cannot use them again in Manufacture / Repack entry.,الأرقام التسلسلية {0} تم تسليمها بالفعل. لا يمكنك استخدامها مرة أخرى في قيد التصنيع / إعادة التعبئة.
 Serial Number Series,سلسلة الأرقام التسلسلية
 Serial and Batch,الرقم التسلسلي والدفعة
-Serial and Batch Bundle,حزمة الرقم التسلسلي والدفعة
+Serial and Batch Bundle,حزمة الأرقام التسلسلية والتشغيلات
 Serial and Batch Bundle created,تم إنشاء حزمة الرقم التسلسلي والدفعة
 Serial and Batch Bundle updated,تم تحديث حزمة الرقم التسلسلي والدفعة
 Serial and Batch Bundle {0} is already used in {1} {2}.,حزمة الرقم التسلسلي والدفعة {0} مستخدمة بالفعل في {1} {2}.
@@ -14006,7 +14000,7 @@ Settings for the About Us Page,إعدادات صفحة معلومات عنا
 Settle against Advances,التسوية مقابل الدفعات المقدمة
 Settle all Payables and Receivables before submission,تسوية جميع الذمم الدائنة والمدينة قبل الإرسال
 Settled,تمت التسوية
-Setup,الإعداد
+Setup,البيانات الأساسية
 Setup > Customize Form,الإعداد > تخصص النموذج
 Setup > User,الإعداد > المستخدم
 Setup > User Permissions,الإعداد > أذونات المستخدم
@@ -14037,13 +14031,13 @@ Shift Actual End,النهاية الفعلية للوردية
 Shift Actual End Time,وقت النهاية الفعلية للوردية
 Shift Actual Start,البداية الفعلية للوردية
 Shift Actual Start Time,وقت البداية الفعلية للوردية
-Shift Assignment,تعيين الوردية
+Shift Assignment,تعيين وردية
 Shift Assignment Details,تفاصيل تعيين الوردية
 Shift Assignment History,سجل تعيين الوردية
-Shift Assignment Tool,أداة تعيين الوردية
+Shift Assignment Tool,أداة تعيين الورديات
 Shift Assignment: {0} created for Employee: {1},تعيين الوردية: تم إنشاء {0} للموظف: {1}
 Shift Assignments created for the schedule between {0} and {1} via background job,تم إنشاء تعيينات الوردية للجدول الزمني بين {0} و {1} عبر وظيفة في الخلفية
-Shift Attendance,حضور الوردية
+Shift Attendance,حضور المناوبة
 Shift Details,تفاصيل الوردية
 Shift End,نهاية الوردية
 Shift End Time,وقت نهاية الوردية
@@ -14055,8 +14049,8 @@ Shift Request Approver,معتمد طلب الوردية
 Shift Request Filters,عوامل تصفية طلب الوردية
 Shift Requests ending before this date will be excluded.,سيتم استبعاد طلبات الوردية التي تنتهي قبل هذا التاريخ.
 Shift Requests starting after this date will be excluded.,سيتم استبعاد طلبات الوردية التي تبدأ بعد هذا التاريخ.
-Shift Schedule,جدول الوردية
-Shift Schedule Assignment,تعيين جدول الوردية
+Shift Schedule,جدول الورديات
+Shift Schedule Assignment,تعيين جدول الورديات
 Shift Settings,إعدادات الوردية
 Shift Start,بداية الوردية
 Shift Start Time,وقت بداية الوردية
@@ -14545,7 +14539,7 @@ Stock Closing Entry {0} already exists for the selected date range,قيد إقف
 Stock Closing Log,سجل إقفال المخزون
 Stock Details,تفاصيل المخزون
 Stock Entries already created for Work Order {0}: {1},قيود المخزون التي تم إنشاؤها بالفعل لأمر العمل {0}: {1}
-Stock Entry,قيد المخزون
+Stock Entry,حركة مخزون
 Stock Entry (Outward GIT),قيد المخزون (بضاعة بالطريق صادرة)
 Stock Entry Child,فرع قيد المخزون
 Stock Entry Detail,تفاصيل قيد المخزون
@@ -14559,9 +14553,9 @@ Stock Expenses,مصروفات المخزون
 Stock Frozen Up To,المخزون مجمد حتى
 Stock In Hand,المخزون المتوفر
 Stock Items,الأصناف المخزنية
-Stock Ledger,دفتر أستاذ المخزون
+Stock Ledger,سجل المخزون
 Stock Ledger Entries and GL Entries are reposted for the selected Purchase Receipts,تتم إعادة ترحيل قيود دفتر أستاذ المخزون وقيود دفتر الأستاذ العام لإيصالات استلام المشتريات المحددة
-Stock Ledger Entry,قيد دفتر أستاذ المخزون
+Stock Ledger Entry,قيد دفتر المخزون
 Stock Ledger ID,معرف دفتر أستاذ المخزون
 Stock Ledger Invariant Check,التحقق من ثوابت دفتر أستاذ المخزون
 Stock Ledger Variance,تباين دفتر أستاذ المخزون
@@ -14573,7 +14567,7 @@ Stock Movement,حركة المخزون
 Stock Options,خيارات المخزون
 Stock Partially Reserved,المخزون محجوز جزئيًا
 Stock Planning,تخطيط المخزون
-Stock Projected Qty,كمية المخزون المتوقعة
+Stock Projected Qty,الكمية المتوقعة بالمخزون
 Stock Qty,كمية المخزون
 Stock Qty vs Batch Qty,كمية المخزون مقابل كمية الدفعة
 Stock Qty vs Serial No Count,كمية المخزون مقابل عدد الأرقام التسلسلية
@@ -14677,11 +14671,11 @@ Subcontracted Purchase Order,أمر شراء للتعاقد من الباطن
 Subcontracted Quantity,الكمية المتعاقد عليها من الباطن
 Subcontracted Raw Materials To Be Transferred,المواد الخام المتعاقد عليها من الباطن المراد نقلها
 Subcontracting,التعاقد من الباطن
-Subcontracting BOM,قائمة مواد التعاقد من الباطن
+Subcontracting BOM,قائمة مواد التصنيع من الباطن
 Subcontracting Conversion Factor,معامل تحويل التعاقد من الباطن
 Subcontracting Delivery,تسليم التعاقد من الباطن
 Subcontracting Inward,استلام التعاقد من الباطن
-Subcontracting Inward Order,أمر استلام للتعاقد من الباطن
+Subcontracting Inward Order,أمر تصنيع وارد من متعاقد
 Subcontracting Inward Order Count,عدد أوامر الاستلام للتعاقد من الباطن
 Subcontracting Inward Order Item,صنف أمر الاستلام للتعاقد من الباطن
 Subcontracting Inward Order Received Item,الصنف المستلم بأمر الاستلام للتعاقد من الباطن
@@ -14689,7 +14683,7 @@ Subcontracting Inward Order Scrap Item,صنف خردة بأمر الاستلام
 Subcontracting Inward Order Secondary Item,صنف ثانوي بأمر الاستلام للتعاقد من الباطن
 Subcontracting Inward Order Service Item,صنف خدمي بأمر الاستلام للتعاقد من الباطن
 Subcontracting Inward Settings,إعدادات استلام التعاقد من الباطن
-Subcontracting Order,أمر التعاقد من الباطن
+Subcontracting Order,أمر تصنيع من الباطن
 Subcontracting Order (Draft) will be auto-created on submission of Purchase Order.,سيتم إنشاء أمر التعاقد من الباطن (مسودة) تلقائيًا عند إرسال أمر الشراء.
 Subcontracting Order Item,صنف أمر التعاقد من الباطن
 Subcontracting Order Service Item,صنف خدمي بأمر التعاقد من الباطن
@@ -14698,7 +14692,7 @@ Subcontracting Order {0} created.,تم إنشاء أمر التعاقد من ا�
 Subcontracting Outward Order,أمر إصدار للتعاقد من الباطن
 Subcontracting Outward Order Count,عدد أوامر الإصدار للتعاقد من الباطن
 Subcontracting Purchase Order,أمر شراء للتعاقد من الباطن
-Subcontracting Receipt,إيصال استلام التعاقد من الباطن
+Subcontracting Receipt,إذن استلام تصنيع من الباطن
 Subcontracting Receipt Item,صنف إيصال استلام التعاقد من الباطن
 Subcontracting Receipt Supplied Item,صنف مورد بإيصال استلام التعاقد من الباطن
 Subcontracting Return,مرتجع التعاقد من الباطن
@@ -14818,7 +14812,7 @@ Sunday,الأحد
 Supplied Item,صنف مورد
 Supplied Items,أصناف موردة
 Supplied Qty,الكمية الموردة
-Supplier,المورد
+Supplier,مورد
 Supplier > Supplier Type,المورد > نوع المورد
 Supplier Address,عنوان المورد
 Supplier Address Details,تفاصيل عنوان المورد
@@ -14826,7 +14820,7 @@ Supplier Addresses And Contacts,عناوين الموردين وجهات الا�
 Supplier Contact,جهة اتصال المورد
 Supplier Delivery Note,إذن تسليم المورد
 Supplier Details,تفاصيل المورد
-Supplier Group,مجموعة الموردين
+Supplier Group,مجموعة موردين
 Supplier Group Item,صنف مجموعة الموردين
 Supplier Group Name,اسم مجموعة الموردين
 Supplier Info,معلومات المورد
@@ -14856,15 +14850,15 @@ Supplier Quotation {0} Created,تم إنشاء عرض سعر المورد {0}
 Supplier Reference,مرجع المورد
 Supplier Required,المورد مطلوب
 Supplier Score,تقييم المورد
-Supplier Scorecard,بطاقة أداء المورد
-Supplier Scorecard Criteria,معايير بطاقة أداء المورد
+Supplier Scorecard,تقييم المورد
+Supplier Scorecard Criteria,معايير تقييم المورد
 Supplier Scorecard Period,فترة بطاقة أداء المورد
 Supplier Scorecard Scoring Criteria,معايير تسجيل بطاقة أداء المورد
 Supplier Scorecard Scoring Standing,ترتيب تسجيل بطاقة أداء المورد
 Supplier Scorecard Scoring Variable,متغير تسجيل بطاقة أداء المورد
 Supplier Scorecard Setup,إعداد بطاقة أداء المورد
-Supplier Scorecard Standing,ترتيب بطاقة أداء المورد
-Supplier Scorecard Variable,متغير بطاقة أداء المورد
+Supplier Scorecard Standing,تصنيف تقييم المورد
+Supplier Scorecard Variable,متغيرات تقييم المورد
 Supplier Type,نوع المورد
 Supplier Warehouse,مخزن المورد
 Supplier delivers to Customer,المورد يسلم للعميل
@@ -15135,17 +15129,17 @@ Tenure,فترة شغل المنصب
 Term Details,تفاصيل الشرط
 Terms,الشروط
 Terms & Conditions,الشروط والأحكام
-Terms Template,نموذج الشروط
+Terms Template,قالب الشروط والأحكام
 Terms and Conditions,الشروط والأحكام
 Terms and Conditions Content,محتوى الشروط والأحكام
 Terms and Conditions Details,تفاصيل الشروط والأحكام
 Terms and Conditions Help,مساعدة الشروط والأحكام
 Terms and Conditions Template,نموذج الشروط والأحكام
-Territory,المنطقة
+Territory,المناطق
 Territory Item,صنف المنطقة
 Territory Manager,مدير المنطقة
 Territory Name,اسم المنطقة
-Territory Target Variance Based On Item Group,انحراف هدف المنطقة بناءً على مجموعة الأصناف
+Territory Target Variance Based On Item Group,انحراف هدف المنطقة حسب مجموعة الأصناف
 Territory Targets,أهداف المنطقة
 Territory Wise Sales,المبيعات حسب المنطقة
 Territory-wise Sales,المبيعات حسب المنطقة
@@ -15619,7 +15613,7 @@ Timeout (In Seconds),المهلة (بالثواني)
 Timer,مؤقت
 Timer exceeded the given hours.,تجاوز المؤقت الساعات المحددة.
 Timeseries,السلسلة الزمنية
-Timesheet,الجدول الزمني
+Timesheet,كشف ساعات العمل
 Timesheet Billing Summary,ملخص فوترة الجدول الزمني
 Timesheet Detail,تفاصيل الجدول الزمني
 Timesheet Details,تفاصيل الجدول الزمني
@@ -16021,11 +16015,11 @@ Trainer Email,البريد الإلكتروني للمدرب
 Trainer Name,اسم المدرب
 Training,تدريب
 Training Date,تاريخ التدريب
-Training Event,حدث تدريبي
+Training Event,فعالية تدريبية
 Training Event Employee,موظف الحدث التدريبي
 Training Event:,الحدث التدريبي:
 Training Events,الأحداث التدريبية
-Training Feedback,ملاحظات التدريب
+Training Feedback,تقييم التدريب
 Training Program,برنامج تدريبي
 Training Result,نتيجة التدريب
 Training Result Employee,موظف نتيجة التدريب
@@ -16059,7 +16053,7 @@ Transaction date can't be earlier than previous movement date,لا يمكن أن
 Transaction for which tax is withheld,المعاملة التي تم استقطاع الضريبة منها
 Transaction from which tax is withheld,المعاملة التي يُستقطع منها الضريبة
 Transaction not allowed against stopped Work Order {0},المعاملة غير مسموح بها مقابل أمر العمل المتوقف {0}
-Transaction reference no {0} dated {1},رقم مرجع المعاملة {0} بتاريخ {1}
+Transaction reference no {0} dated {1},رقم مرجع العملية {0} بتاريخ {1}
 Transactions,المعاملات
 Transactions Annual History,السجل السنوي للمعاملات
 Transactions against the Company already exist! Chart of Accounts can only be imported for a Company with no transactions.,المعاملات مقابل الشركة موجودة بالفعل! لا يمكن استيراد دليل الحسابات إلا لشركة ليس لديها معاملات.
@@ -16105,7 +16099,7 @@ Transporter Details,تفاصيل الناقل
 Transporter Info,معلومات الناقل
 Transporter Name,اسم الناقل
 Trash,المهملات
-Travel,سفر
+Travel,السفر
 Travel Advance Required,سلفة سفر مطلوبة
 Travel Expenses,مصروفات السفر
 Travel From,السفر من
@@ -16124,7 +16118,7 @@ Tree structures are implemented using Nested Set,يتم تنفيذ الهياك�
 Tree view is not available for {0},العرض الشجري غير متوفر لـ {0}
 Trial Balance,ميزان المراجعة
 Trial Balance (Simple),ميزان المراجعة (بسيط)
-Trial Balance for Party,ميزان المراجعة للجهة
+Trial Balance for Party,ميزان مراجعة حسب الطرف
 Trial Period End Date,تاريخ انتهاء الفترة التجريبية
 Trial Period End Date Cannot be before Trial Period Start Date,تاريخ انتهاء الفترة التجريبية لا يمكن أن يكون قبل تاريخ بدء الفترة التجريبية
 Trial Period Start Date,تاريخ بدء الفترة التجريبية
@@ -16173,7 +16167,7 @@ UNSEEN,غير مقروء
 UOM,وحدة القياس
 UOM Category,فئة وحدة القياس
 UOM Conversion Detail,تفاصيل تحويل وحدة القياس
-UOM Conversion Factor,عامل تحويل وحدة القياس
+UOM Conversion Factor,معامل تحويل الوحدات
 UOM Conversion factor ({0} -> {1}) not found for item: {2},عامل تحويل وحدة القياس ({0} -> {1}) غير موجود للصنف: {2}
 UOM Conversion factor is required in row {0},عامل تحويل وحدة القياس مطلوب في الصف {0}
 UOM Name,اسم وحدة القياس
@@ -16201,7 +16195,7 @@ URL to go to on clicking the slideshow image,الرابط للانتقال إل�
 UTM Analytics,تحليلات UTM
 UTM Campaign,حملة UTM
 UTM Medium,وسيط UTM
-UTM Source,مصدر UTM
+UTM Source,مصدر الحملة (UTM)
 UUID,المعرف الفريد العالمي (UUID)
 Un-following document {0},إلغاء متابعة المستند {0}
 UnBuffered Cursor,مؤشر غير مخزن مؤقتاً
@@ -16255,7 +16249,7 @@ Unit,وحدة
 Unit Of Measure,وحدة القياس
 Unit Price,سعر الوحدة
 Unit of Measure,وحدة القياس
-Unit of Measure (UOM),وحدة القياس (UOM)
+Unit of Measure (UOM),وحدة القياس
 Unit of Measure {0} has been entered more than once in Conversion Factor Table,تم إدخال وحدة القياس {0} أكثر من مرة في جدول عوامل التحويل
 Units of Measure,وحدات القياس
 Unknown,غير معروف
@@ -16280,7 +16274,7 @@ Unmarked Employees HTML,HTML الموظفين غير المحددين
 Unmarked days,أيام غير محددة
 Unpaid,غير مدفوع
 Unpaid Accrual,مستحق غير مدفوع
-Unpaid Expense Claim,مطالبة مصروفات غير مدفوعة
+Unpaid Expense Claim,مطالبات مصروفات غير مسددة
 Unpaid and Discounted,غير مدفوع ومخصوم
 Unplanned machine maintenance,صيانة آلة غير مخططة
 Unpublish,إلغاء النشر
@@ -16623,7 +16617,7 @@ Valuation,التقييم
 Valuation (I - K),التقييم (I - K)
 Valuation Field Type,نوع حقل التقييم
 Valuation Method,طريقة التقييم
-Valuation Rate,تكلفة الوحدة
+Valuation Rate,التكلفة
 Valuation Rate (In / Out),تكلفة الوحدة (وارد / صادر)
 Valuation Rate Missing,معدل التقييم مفقود
 "Valuation Rate for the Item {0}, is required to do accounting entries for {1} {2}.",معدل التقييم للصنف {0}، مطلوب لإجراء القيود المحاسبية لـ {1} {2}.
@@ -16696,10 +16690,10 @@ Variant Of,متغير لـ
 Variant creation has been queued.,تم وضع إنشاء المتغير في قائمة الانتظار.
 Variants,المتغيرات
 Vegetarian,نباتي
-Vehicle,مركبة
+Vehicle,السيارة
 Vehicle Date,تاريخ المركبة
-Vehicle Expenses,مصروفات المركبة
-Vehicle Log,سجل المركبة
+Vehicle Expenses,مصروفات السيارات
+Vehicle Log,سجل السيارة
 Vehicle No,رقم المركبة
 Vehicle Number,رقم المركبة
 Vehicle Service,خدمة المركبة
@@ -16818,7 +16812,7 @@ Wages,الأجور
 Waiting for payment...,في انتظار الدفع...
 Walk In,دخول بدون موعد
 Want to discuss?,تريد المناقشة؟
-Warehouse,مخزن
+Warehouse,المخازن
 Warehouse Capacity Summary,ملخص سعة المخزن
 Warehouse Capacity for Item '{0}' must be greater than the existing stock level of {1} {2}.,يجب أن تكون سعة المخزن للصنف '{0}' أكبر من مستوى المخزون الحالي البالغ {1} {2}.
 Warehouse Contact Info,معلومات الاتصال بالمخزن
@@ -17033,7 +17027,7 @@ Work Experience Calculation Method,طريقة حساب خبرة العمل
 Work From Date,العمل من تاريخ
 Work From Home,العمل من المنزل
 Work In Progress,أعمال تحت التنفيذ
-Work Order,أمر عمل
+Work Order,أمر تشغيل
 Work Order / Subcontract PO,أمر عمل / أمر شراء للتعاقد من الباطن
 Work Order Analysis,تحليل أمر العمل
 Work Order Consumed Materials,المواد المستهلكة في أمر العمل
@@ -17586,7 +17580,7 @@ is enabled,ممكن
 jane@example.com,jane@example.com
 john@doe.com,john@doe.com
 johndoe@mail.com,johndoe@mail.com
-just now,الآن فقط
+just now,الآن
 label,تسمية
 lft,يسار
 light-blue,أزرق فاتح
@@ -17645,7 +17639,7 @@ quotation_item,صنف عرض السعر
 ratings,التقييمات
 read,قراءة
 reason,السبب
-received from,مستلم من
+received from,مقبوض من
 red,أحمر
 removed,تمت الإزالة
 renamed from {0} to {1},تمت إعادة التسمية من {0} إلى {1}
@@ -17757,7 +17751,7 @@ yyyy-mm-dd,سنة-شهر-يوم
 {0} Liked,أعجب به {0}
 {0} List,قائمة {0}
 {0} List View Settings,إعدادات عرض قائمة {0}
-{0} M,{0} مليون
+{0} M,{0} شهر
 {0} Map,خريطة {0}
 {0} Missing,{0} مفقود
 {0} Name,اسم {0}
@@ -18028,13 +18022,13 @@ yyyy-mm-dd,سنة-شهر-يوم
 {0} variants created.,تم إنشاء {0} متغيرات.
 {0} view is currently unsupported in Custom Financial Report.,طريقة العرض {0} غير مدعومة حاليًا في التقرير المالي المخصص.
 {0} viewed this,شاهد {0} هذا
-{0} w,{0} أ
+{0} w,{0} أسبوع
 {0} weeks ago,منذ {0} أسابيع
 {0} will be given as discount.,سيتم منح {0} كخصم.
 {0} will be set as the {1} in subsequently scanned items,سيتم تعيين {0} كـ {1} في الأصناف الممسوحة ضوئيًا لاحقًا
 {0} will be updated for the following Salary Structures: {1}.,سيتم تحديث {0} لهياكل الرواتب التالية: {1}.
 {0} with the role <strong>{1}</strong>,{0} بدور <strong>{1}</strong>
-{0} y,{0} س
+{0} y,{0} سنة
 {0} years ago,منذ {0} سنوات
 {0} {1},{0} {1}
 {0} {1} Manually,{0} {1} يدويًا
@@ -18199,7 +18193,7 @@ Item Shortage Summary,ملخص نقص الأصناف
 Warehouse wise Stock Value,قيمة المخزون حسب المخزن
 Accounts Setup,إعداد الحسابات
 frequency,التكرار
-Tax Template,قالب الضريبة
+Tax Template,قالب الضرائب
 Picked Quantity,الكمية الملتقطة
 UOM Conversion Details,تفاصيل تحويل وحدة القياس
 Is Purchase Item,هو صنف مشتريات
@@ -18498,9 +18492,7 @@ default_wip_warehouse,مخزن_الأعمال_تحت_التنفيذ_الافتر
 default_fg_warehouse,مخزن_البضائع_التامة_الصنع_الافتراضي
 default_scrap_warehouse,مخزن_الخردة_الافتراضي
 Inward Order,طلب وارد
-Subcontracting Inward Order,طلب تعاقد من الباطن وارد
 Outward Order,طلب صادر
-Subcontracting Order,طلب تعاقد من الباطن
 Other Info,معلومات أخرى
 naming_series,سلسلة_التسمية
 stock_entry_type,نوع_قيد_المخزون
@@ -18638,8 +18630,8 @@ Allow this item to be used in purchase transactions.,السماح باستخدا
 Allow this item to be used in sales transactions.,السماح باستخدام هذا الصنف في معاملات البيع.
 Allowed Doctypes for Guest Uploads,أنواع المستندات المسموح بها لتحميلات الضيوف
 Allowed special characters are '/' and '-',الأحرف الخاصة المسموح بها هي '/' و '-'
-Amount {0} {1} adjusted against {2} {3},المبلغ {0} {1} تمت تسويته مقابل {2} {3}
-Amount {0} {1} as adjustment to {2},المبلغ {0} {1} كتسوية لـ {2}
+Amount {0} {1} adjusted against {2} {3},تمت تسوية مبلغ {0} {1} مقابل {2} {3}
+Amount {0} {1} as adjustment to {2},مبلغ {0} {1} كتسوية على {2}
 Annual CTC,التكلفة السنوية للشركة
 Applicable on POS Invoice,ينطبق على فاتورة نقاط البيع
 Are you sure you want to relink this communication?,هل أنت متأكد أنك تريد إعادة ربط هذا الاتصال؟
@@ -18694,7 +18686,7 @@ ERPNext will make a stock ledger entry for each transaction of this item. Keep u
 Edit row,تعديل الصف
 Edit {0} rows,تعديل {0} صفوف
 Elapsed Time,الوقت المنقضي
-Employee CTC Break-up,تفصيل التكلفة للشركة للموظف
+Employee CTC Break-up,تفصيل إجمالي تكلفة الموظف
 EmptyState,حالة فارغة
 Enable <b>{0}</b> on the Item master to proceed with {1} inspection.,قم بتمكين <b>{0}</b> في الملف الرئيسي للصنف للمتابعة مع فحص {1}.
 Enable bulk edit for child table fields in Form view.,تمكين التحرير الجماعي لحقول الجدول الفرعي في عرض النموذج.
@@ -18927,7 +18919,6 @@ updated delivered quantity for item {0} to {1},تم تحديث الكمية ال
 {0} is required.,{0} مطلوب.
 {0} row(s) selected,تم تحديد {0} صف (صفوف)
 Email,البريد الإلكتروني
-Attendance,الحضور
 Payroll,الرواتب
 Printing,الطباعة
 System,النظام
@@ -19045,19 +19036,19 @@ Registers,السجلات
 Supplier Ledger,سجل حساب المورد
 Consolidated Report,القائمة المالية المجمعة
 Customer Ledger,سجل حساب العميل
-AR Summary,ملخص الحسابات المدينة
-AP Summary,ملخص الحسابات الدائنة
+AR Summary,ملخص أرصدة العملاء المدينة
+AP Summary,ملخص أرصدة الموردين الدائنة
 Item-wise sales Register,سجل المبيعات حسب الصنف
-Exemption Declaration,إقرار الإعفاء
-Exemption Submission Proof,تقديم إثبات الإعفاء
-Benefit Application,طلب المزايا
-Benefit Claim,مطالبة المزايا
+Exemption Declaration,إقرار الإعفاء الضريبي
+Exemption Submission Proof,مستندات إثبات الإعفاء
+Benefit Application,طلب مزايا
+Benefit Claim,مطالبة مزايا
 Feedback Template,قالب الملاحظات
 Materials To Be Transferred,المواد المطلوب نقلها
 Items To Be Received,الأصناف المطلوب استلامها
 Material Planning,تخطيط المواد
-Leave Balance Summary,ملخص رصيد الإجازات
-Job Portal,بوابة الوظائف
+Leave Balance Summary,ملخص أرصدة الإجازات
+Job Portal,بوابة التوظيف
 ETA Details,تفاصيل مصلحة الضرائب
 ETA Issuer Type,نوع جهة الإصدار (مصلحة الضرائب)
 ETA Tax ID,الرقم الضريبي (مصلحة الضرائب)
@@ -21024,7 +21015,7 @@ NPA,الأصول غير المنتظمة (NPA)
 <p>تُنشأ القوالب باستخدام لغة Jinja. لمعرفة المزيد عن Jinja، <a class=""strong"" href=""http://jinja.pocoo.org/docs/dev/templates/"">راجع هذه الوثائق.</a></p>"
 Manage Dock,إدارة شريط التطبيقات
 Manage {0} Dock,إدارة شريط تطبيقات {0}
-ERPNext,إدارة الأعمال
+ERPNext,RedERP
 No private workspaces yet,لا توجد مساحات عمل خاصة بعد
 A private workspace is yours alone. Only you can see it.,مساحة العمل الخاصة ملك لك وحدك، ولا يمكن لغيرك رؤيتها.
 All apps,كل التطبيقات
@@ -21044,3 +21035,576 @@ Add manually,إضافة يدويًا
 Fill in a blank form,تعبئة نموذج فارغ
 Import,استيراد
 Add many from a spreadsheet,إضافة عدة سجلات من جدول بيانات
+1 batch that shares one value,تشغيلة واحدة بقيمة موحّدة
+1 bill,فاتورة واحدة
+1 day early,قبل الموعد بيوم واحد
+1 day late,متأخر بيوم واحد
+1 entry,قيد واحد
+1 entry below was recalculated because of it.,أُعيد احتساب قيد واحد أدناه نتيجةً لذلك.
+1 entry has figures that don't add up,يوجد قيد واحد به أرقام غير متطابقة.
+1 entry was posted with an earlier date,رُحّل قيد واحد بتاريخ سابق.
+1 item,صنف واحد
+1 notice,إشعار واحد
+1 serial number,رقم تسلسلي واحد
+1 task finished late,اكتملت مهمة واحدة بعد موعدها.
+3D Model,نموذج ثلاثي الأبعاد
+<strong>Total qty</strong> of the rows (<strong>{0}</strong>) does not match the <strong>Item Qty</strong> (<strong>{1}</strong>). Qty of the item will be changed to <strong>{0}</strong>. Are you sure want to proceed?,<strong>إجمالي كميات</strong> الصفوف (<strong>{0}</strong>) يختلف عن <strong>كمية الصنف</strong> (<strong>{1}</strong>). ستتغير كمية الصنف إلى <strong>{0}</strong>. هل تريد المتابعة؟
+"A batch valued batch by batch keeps its own value per unit, and stock leaves it at that value.",إذا قُيّمت التشغيلة على حدة، تحتفظ بتقييمها للوحدة ويُصرف المخزون منها بهذا التقييم.
+A closing balance already exists for Bank Account {0} on {1}.,يوجد بالفعل رصيد ختامي للحساب البنكي {0} بتاريخ {1}.
+A conversion factor already exists between these UOMs.,يوجد بالفعل معامل تحويل بين وحدتي القياس.
+A Customer exists with the same name: {0},يوجد عميل بالاسم نفسه: {0}
+A customer or supplier is required,يجب تحديد عميل أو مورد.
+A design with the status {0} cannot be changed. Make a new revision to change it.,لا يمكن تعديل تصميم حالته {0}. أنشئ مراجعة جديدة للتعديل.
+A draft {0} already exists for this Pick List: {1}. Do you still want to create a new one?,توجد بالفعل مسودة {0} لقائمة التجهيز هذه: {1}. هل تريد إنشاء مسودة أخرى؟
+A later entry against {0} moved the stock this entry reserved. Cancel it first.,حرّك قيد لاحق مرتبط بـ {0} المخزونَ الذي حجزه هذا القيد. ألغِ القيد اللاحق أولًا.
+A newer revision of this design already exists.,توجد بالفعل مراجعة أحدث لهذا التصميم.
+A phantom BOM cannot use 'Produce Item per Operation'.,لا يمكن استخدام خيار «إنتاج صنف لكل عملية» مع قائمة مواد التجميعة الافتراضية.
+A Process Period Closing Voucher already exists for {0},يوجد بالفعل مستند معالجة إقفال الفترة لـ {0}.
+A purchase return goes out at the rate on the receipt it reverses.,يُصرف مرتجع المشتريات بمعدل التقييم الوارد في إذن الاستلام الذي يعكسه.
+A recalculation is queued for this item and warehouse. The rates below may change once it finishes.,إعادة الاحتساب لهذا الصنف والمخزن في قائمة الانتظار. قد تتغيّر المعدلات أدناه بعد اكتمالها.
+A repost is already queued for this item and warehouse.,توجد بالفعل عملية إعادة ترحيل في قائمة الانتظار لهذا الصنف والمخزن.
+A return takes the lot that came in at the same rate,يُحتسب المرتجع بمعدل تقييم التشغيلة الواردة نفسها.
+A row in {0} was removed because its design part is not in the new design file.,حُذف صف من {0} لأن الجزء المقابل له غير موجود في ملف التصميم الجديد.
+A sub-assembly BOM is made for one unit.,تُعد قائمة مواد التجميعة الفرعية لوحدة واحدة.
+"A task shared by several people counts for each of them. Group tasks are left out, as their subtasks carry the work.",تُحتسب المهمة المشتركة لكل شخص مكلّف بها. تقتصر الحسبة على المهام الفرعية للمهام المجمّعة.
+"A transaction for customer {0} is blocked by its credit limit. Current outstanding: {1}, credit limit: {2}",توقفت معاملة العميل {0} بسبب الحد الائتماني. الرصيد المستحق الحالي: {1}، والحد الائتماني: {2}.
+Account Name cannot be empty,اسم الحساب مطلوب.
+Account {0} and Party Type {1} have different account types,نوع الحساب {0} يختلف عن نوع الحساب المطلوب للطرف من النوع {1}.
+Accounting Dimension,بُعد محاسبي,Name of a DocType
+accounts,الحسابات
+Accounts and Transaction Details,تفاصيل الحسابات والمعاملات
+Across 1 purchase order,ضمن أمر شراء واحد
+Across {0} purchase orders,ضمن {0} من أوامر الشراء
+Actual End date (via Timesheet),تاريخ الانتهاء الفعلي (من كشف ساعات العمل)
+Actual qty in all warehouses of {0},الكمية الفعلية في جميع مخازن {0}
+Actual Start date (via Timesheet),تاريخ البدء الفعلي (من كشف ساعات العمل)
+Actual Time in hours (via Timesheet),عدد ساعات العمل الفعلية (من كشف ساعات العمل)
+Add 3D Model,إضافة نموذج ثلاثي الأبعاد
+Add Another Batch,إضافة تشغيلة أخرى
+Add Back to BOM,إعادة الإضافة إلى قائمة المواد
+Add budget,إضافة ميزانية
+Add Customer Specific Item,إضافة صنف خاص بالعميل
+Add Holidays,إضافة عطلات
+Add Material,إضافة مادة
+Add material to {0},إضافة مادة إلى {0}
+Add Operation,إضافة عملية
+Add raw material,إضافة مادة خام
+Add raw materials to the finished good.,أضف المواد الخام إلى المنتج التام.
+Add Sub-Assembly BOM,إضافة قائمة مواد لتجميعة فرعية
+Add Supplier Specific Item,إضافة صنف خاص بالمورد
+Add Task,إضافة مهمة
+Add the items of each sub-assembly BOM under the sub-assembly.,أضف أصناف قائمة مواد كل تجميعة فرعية تحت التجميعة المعنية.
+Add to,إضافة إلى
+Additional Salary,مبلغ إضافي أو خصم من الراتب,Name of a DocType
+Adds up to,يبلغ إجماليه
+Adjustment during the period,التسوية خلال الفترة
+Advance Payment Ledger Entry,قيد دفتر المدفوعات المقدمة,Name of a DocType
+Advances Paid,الدفعات المقدمة المسددة
+"After this, only items in Customer Specific Items can be sold to this customer.",بعد ذلك، يقتصر البيع لهذا العميل على الأصناف المضافة إلى قائمة أصنافه الخاصة.
+"After this, only items in Supplier Specific Items can be bought from this supplier.",بعد ذلك، يقتصر الشراء من هذا المورد على الأصناف المضافة إلى قائمة أصنافه الخاصة.
+Alias,الاسم المختصر
+All batches share one value per unit.,تُقيّم جميع التشغيلات بالقيمة نفسها لكل وحدة.
+All batches together,كل التشغيلات مجتمعة
+All billable time invoiced,فُوترت كل الساعات القابلة للفوترة.
+All milestones met,تم تحقيق جميع المراحل الرئيسية.
+All parts are mapped to items,جميع الأجزاء مرتبطة بأصناف.
+All quantities of Item {0} in {1} are already linked to Assets.,كل كميات الصنف {0} في {1} مرتبطة بالفعل بأصول.
+All rejected qty of {0} {1} is already returned.,أُعيدت بالفعل كل الكمية المرفوضة من {0} {1}.
+All serial numbers together,كل الأرقام التسلسلية مجتمعة
+All tasks completed,اكتملت جميع المهام.
+All tasks were cancelled,أُلغيت جميع المهام.
+All units share one average rate.,تشترك جميع الوحدات في متوسط تقييم واحد.
+All without a budget,جميعها بدون ميزانية
+Allocate by Item-wise Tax,التوزيع حسب ضريبة كل صنف
+Allow sales invoice creation without delivery note,السماح بإنشاء فاتورة مبيعات بدون إذن تسليم
+Allow sales invoice creation without sales order,السماح بإنشاء فاتورة مبيعات بدون طلبية مبيعات
+Allows operations in a BOM. Work Orders make Job Cards for these operations.,يسمح بإضافة عمليات إلى قائمة المواد. تُنشئ أوامر التشغيل بطاقات تشغيل لهذه العمليات.
+Already Paused,متوقف مؤقتًا بالفعل
+Already Started,بدأ بالفعل
+Ambiguous Company Field,حقل الشركة غير محدد بوضوح
+Ambiguous Exchange Journal,قيد فروق العملة غير محدد بوضوح
+Amount per period,المبلغ لكل فترة
+An employee can only appear once in an Employee Group,يمكن إضافة الموظف مرة واحدة فقط إلى مجموعة الموظفين.
+Appointment Duration must be greater than 0 minutes.,يجب أن تكون مدة الموعد أكبر من صفر دقيقة.
+Appointment must start at the beginning of an available slot.,يجب أن يبدأ الموعد عند بداية فترة متاحة.
+Appointment With must be a Customer or a Lead,يجب أن يكون الموعد مع عميل أو عميل محتمل.
+Ask a Stock Manager to repost from this entry.,اطلب من مسؤول المخزون إعادة الترحيل بدءًا من هذا القيد.
+Assemblies {0} and {1} are mapped to item {2} but have different raw materials.,التجميعتان {0} و{1} مرتبطتان بالصنف {2}، لكن موادهما الخام مختلفة.
+Asset,أصل,Name of a DocType
+Asset Capitalization,رسملة أصل,Name of a DocType
+Asset Depreciation Schedule,جدول إهلاك الأصل,Name of a DocType
+Asset Gross Value,القيمة الإجمالية للأصل
+Asset Maintenance Log,سجل صيانة الأصل,Name of a DocType
+Asset Movement,حركة أصل,Name of a DocType
+Asset Repair {0} deleted,تم حذف مستند إصلاح الأصل {0}.
+Asset Repair {0} discarded,تم تجاهل مستند إصلاح الأصل {0}.
+Asset Repair {0} marked as Cancelled,حُدّثت حالة مستند إصلاح الأصل {0} إلى «ملغى».
+Asset Repair {0} marked as Completed,حُدّثت حالة مستند إصلاح الأصل {0} إلى «مكتمل».
+Asset Request,طلب أصل
+Asset Request,طلب أصل,Name of a DocType
+Asset returned by Employee {0},أعاد الموظف {0} الأصل
+Asset Shift Allocation,تخصيص وردية تشغيل للأصل,Name of a DocType
+Asset Shift Factor,معامل وردية تشغيل الأصل,Name of a DocType
+Asset Split,تقسيم الأصل
+Asset Value Adjustment,تسوية قيمة أصل,Name of a DocType
+Asset Value Adjustment cannot be posted before the last depreciation entry dated {0},لا يمكن ترحيل تسوية قيمة الأصل قبل تاريخ أحدث قيد إهلاك، وهو {0}.
+Asset Value After Depreciation,قيمة الأصل بعد الإهلاك
+Asset Value Updated,تم تحديث قيمة الأصل
+"Asset {0} cannot be restored, as it is not scrapped",لا يمكن استعادة الأصل {0} لأنه غير مستبعد.
+"Asset {0} cannot be split, as it is {1}",لا يمكن تقسيم الأصل {0} لأن حالته هي {1}
+"Asset {0} is disposed, its value cannot be adjusted",تم التخلص من الأصل {0}، لذلك لا يمكن تسوية قيمته.
+Asset {0} is {1} and cannot be moved,لا يمكن نقل الأصل {0} لأن حالته {1}.
+"Asset {0} was split into Asset {1} after this adjustment, so it cannot be cancelled. Adjust the value of each asset instead.",قُسّم الأصل {0} إلى الأصل {1} بعد هذه التسوية، لذلك لا يمكن إلغاء التسوية. سوِّ قيمة كل أصل على حدة.
+Assigned to,مكلّف بها
+"At most {0} pts behind, on {1}",التأخير بحد أقصى {0} نقاط بتاريخ {1}
+Attach a STEP file (.step or .stp) or a CSV file.,أرفق ملف STEP بامتداد .step أو .stp، أو ملف CSV.
+Attendance,حضور,Name of a DocType
+Attendance Request,طلب تعديل الحضور,Name of a DocType
+Availability slots for {0} cannot overlap: rows {1} and {2},لا يجوز أن تتداخل الفترات المتاحة لـ {0} في الصفين {1} و{2}.
+Average per unit,متوسط القيمة للوحدة
+B,مليار,Number system
+Backdated,بتاريخ سابق
+Bank Account,حساب بنكي,Name of a DocType
+Bank Account {0} does not belong to Company {1},الحساب البنكي {0} لا يتبع شركة {1}.
+Bank Account {0} does not belong to {1} {2},الحساب البنكي {0} لا يتبع {1} {2}.
+Bank Account {0} is missing or disabled,الحساب البنكي {0} غير موجود أو معطّل.
+Bank Account {0} must be a company account belonging to {1},يجب أن يكون الحساب البنكي {0} حساب شركة تابعًا لـ {1}.
+Bank Details Change Request,طلب تغيير البيانات البنكية
+Bank Details Change Request,طلب تغيير البيانات البنكية,Name of a DocType
+Bank Transaction,معاملة بنكية,Name of a DocType
+Bank {0} is not linked with Plaid,البنك {0} غير مرتبط بخدمة Plaid.
+Batch,تشغيلة,Name of a DocType
+Batch Nos {0} does not belong to Item {1},أرقام التشغيلات {0} لا تخص الصنف {1}.
+Batch value,قيمة التشغيلة
+Batch {0} has no stock left in {1}.,لا يوجد رصيد متبقٍ للتشغيلة {0} في المخزن {1}.
+"Batch {0} in {1} holds {2} worth {3}, so each unit is valued at {4}.",رصيد التشغيلة {0} في {1} هو {2} بقيمة {3}، وبالتالي تُقيّم كل وحدة بـ {4}.
+Batch {0} is not available in the selected warehouse {1},التشغيلة {0} غير متوفرة في المخزن المحدد {1}.
+"Batch {0} went out at {1}, not its own {2}.",صُرفت التشغيلة {0} بمعدل {1} بينما معدل تقييمها الخاص {2}.
+Batches Exists In Future Transaction(s),توجد التشغيلات في معاملات لاحقة.
+"Batches not valued batch by batch share one value per unit, and stock leaves them at that shared value.",تشترك التشغيلات التي لا تُقيّم على حدة في قيمة موحّدة للوحدة، ويُصرف المخزون منها بهذه القيمة.
+Batches share one value,قيمة موحّدة للتشغيلات
+Billable time not invoiced,وقت قابل للفوترة لم تُصدر له فاتورة.
+"Billed is the amount on Sales Invoices for this project. Cost is the time logged at costing rates, plus purchases and consumed material. Gross margin is Billed less Cost.",المبلغ المفوتر هو إجمالي فواتير مبيعات المشروع. التكلفة تشمل ساعات العمل المسجلة وفق أسعار التكلفة والمشتريات والمواد المستهلكة. هامش الربح الإجمالي هو الفرق بين المبلغ المفوتر والتكلفة.
+Billed − cost,المبلغ المفوتر − التكلفة
+Billed − cost incurred,المبلغ المفوتر − التكلفة الفعلية
+Billed − cost · Planned: sales orders − estimated cost,المبلغ المفوتر − التكلفة. المخطط: أوامر البيع − التكلفة التقديرية.
+BOM,قائمة المواد,Name of a DocType
+BOM Browser,متصفح قوائم المواد
+BOM Creator,منشئ قوائم المواد,Name of a DocType
+BOM Creator Material,مادة في منشئ قائمة المواد
+BOM Creator Material,مادة في منشئ قائمة المواد,Name of a DocType
+BOM Creator Operation,عملية في منشئ قائمة المواد
+BOM Creator Operation,عملية في منشئ قائمة المواد,Name of a DocType
+BOM Node,عقدة قائمة المواد
+BOM Operations,عمليات قائمة المواد
+BOM {0} not found,قائمة المواد {0} غير موجودة.
+BOM {0} uses itself as a raw material.,تستخدم قائمة المواد {0} نفسها مادةً خامًا.
+BOMs are already created from this design. Cancel them to create them again.,أُنشئت قوائم مواد من هذا التصميم بالفعل. ألغِها قبل إعادة إنشائها.
+Booking the expense,تسجيل المصروف
+Books Closed Through,الدفاتر مقفلة حتى تاريخ
+"Bought once, on {0}",تم الشراء مرة واحدة بتاريخ {0}.
+"Bought {0} times, last on {1}",تم الشراء {0} مرة، آخرها بتاريخ {1}.
+Browse {0},تصفّح {0}
+Budget added,تمت إضافة الميزانية.
+Budget left,المتبقي من الميزانية
+Budget records,سجلات الميزانية
+Budget to date,الميزانية حتى تاريخه
+Budget vs spend by account,مقارنة الميزانية بالإنفاق حسب الحساب
+Budget − spent − committed,الميزانية − المنفَق − الملتزَم به
+"Build a multi-level BOM by hand or from a CAD design, plan its operations, and create the BOMs.",ابنِ قائمة مواد متعددة المستويات يدويًا أو من تصميم هندسي، ثم خطّط العمليات وأنشئ قوائم المواد.
+By month,حسب الشهر
+Bypass credit limit check at sales order,تجاوز التحقق من الحد الائتماني عند طلبية المبيعات
+CAD File,ملف التصميم الهندسي
+Call Schedule Row {0}: To time slot should always be ahead of From time slot. Split overnight slots by day.,جدول المكالمات، الصف {0}: يجب أن يكون وقت الانتهاء بعد وقت البدء. قسّم الفترات الممتدة بعد منتصف الليل حسب اليوم.
+Call Type {0} is not submitted.,نوع المكالمة {0} غير معتمد.
+Came back through {0} {1} on {2} at {3},أُعيد من خلال {0} {1} بتاريخ {2} وبمعدل {3}.
+"Came back through {0} {1} on {2} at {3}, but went out at {4}",أُعيد من خلال {0} {1} بتاريخ {2} بمعدل {3}، وكان معدل الصرف {4}.
+Came in through {0} {1} on {2} at {3},ورد من خلال {0} {1} بتاريخ {2} وبمعدل {3}.
+"Came in through {0} {1} on {2} at {3}, but went out at {4}",ورد من خلال {0} {1} بتاريخ {2} بمعدل {3}، وصُرف بمعدل {4}.
+"Cancel Asset Repair {0} instead, it cancels this Stock Entry",ألغِ مستند إصلاح الأصل {0} ليُلغى قيد المخزون هذا تلقائيًا.
+Cancel or delete the deferred revenue entries for Sales Invoice {0} before cancelling this credit note.,ألغِ أو احذف قيود الإيراد المؤجل لفاتورة المبيعات {0} قبل إلغاء هذا الإشعار الدائن.
+Cancel task {0}?,هل تريد إلغاء المهمة {0}؟
+Cancel the Process Period Closing Voucher document to stop processing,ألغِ مستند معالجة إقفال الفترة لإيقاف المعالجة.
+Cannot Cancel Timesheet,لا يمكن إلغاء كشف ساعات العمل.
+Cannot change Report Type of {0} from {1} to {2} because the account or its child accounts have ledger entries.,لا يمكن تغيير نوع تقرير {0} من {1} إلى {2} لأن للحساب أو لحساباته الفرعية قيودًا في دفتر الأستاذ.
+Cannot change the company or company shareholder status while shares or submitted share transfers exist,لا يمكن تغيير الشركة أو حالة المساهم في الشركة ما دامت توجد أسهم أو تحويلات أسهم معتمدة.
+Cannot create Intercompany Sales Invoice. Purchase Invoice {0} already has Sales Invoice {1}.,لا يمكن إنشاء فاتورة مبيعات بين الشركات. فاتورة المشتريات {0} مرتبطة بالفعل بفاتورة المبيعات {1}.
+Cannot create Intercompany {0}. {1} {2} was created from {0} {3}.,لا يمكن إنشاء {0} بين الشركات. فقد أُنشئ {1} {2} من {0} {3}.
+Cannot delete a shareholder with shares or submitted share transfers,لا يمكن حذف مساهم لديه أسهم أو تحويلات أسهم معتمدة.
+"Cannot merge into {0}. Its balance after the merge would be in {1}, but its Balance must be is {2}.",لا يمكن الدمج في {0}. سيكون رصيده بعد الدمج من النوع {1}، بينما يجب أن يكون من النوع {2}.
+Cannot Retry Deletion,تعذّرت إعادة محاولة الحذف
+Cannot uniquely match exchange journals {0} to {1}. Review and cancel the matching exchange journal and reconciliation journal instead.,تعذّر تحديد مطابقة فريدة لقيود فروق العملة {0} مع {1}. راجع قيد فروق العملة وقيد التسوية المطابقين وألغِهما.
+Cheque Print Format Requires Review,تنسيق طباعة الشيك يحتاج إلى مراجعة
+"Choose how the hourly overtime amount is calculated:\n<ol style=""padding-left:15px;""><li>Fixed Hourly Rate: A fixed, manually entered hourly rate.</li>\n<li>Salary Component-Based:\n\n(Sum of selected component amounts) ÷ (Payment Days) ÷ (Standard Daily Hours)</li></ol>","اختر طريقة احتساب أجر ساعة العمل الإضافي:\n<ol style=""padding-left:15px;""><li>معدل ثابت بالساعة: مبلغ ثابت يُدخل يدويًا.</li>\n<li>حسب مكوّنات الراتب:\n\n(مجموع مبالغ المكوّنات المحددة) ÷ (أيام الدفع) ÷ (ساعات العمل اليومية القياسية)</li></ol>"
+Circular reference found for account {0},اكتُشف مرجع دائري للحساب {0}.
+Clients,العملاء
+Closing Account {0} cannot be a group account,لا يمكن استخدام حساب المجموعة {0} حسابًا للإقفال.
+Closing Account {0} does not belong to Company {1},حساب الإقفال {0} لا يتبع شركة {1}.
+Closing Account {0} is disabled,حساب الإقفال {0} معطّل.
+Closing balances can only be recorded for company bank accounts.,لا يمكن تسجيل الأرصدة الختامية إلا للحسابات البنكية الخاصة بالشركة.
+companies,الشركات
+Company {0} does not exist or has no abbreviation,الشركة {0} غير موجودة أو لا يوجد لها اختصار.
+Completion Date cannot be in the future,لا يمكن أن يكون تاريخ الإنجاز في المستقبل
+Conversion Rate from {0} to {1} must be greater than zero.,يجب أن يكون سعر التحويل من {0} إلى {1} أكبر من صفر.
+Conversion Rate must be greater than zero.,يجب أن يكون سعر التحويل أكبر من صفر.
+Convert at Reporting Date Exchange Rate,التحويل بسعر الصرف في تاريخ التقرير
+Convert company currency amounts to account currency at the exchange rate on To Date,حوّل المبالغ من عملة الشركة إلى عملة الحساب بسعر الصرف في تاريخ نهاية الفترة.
+Cost Center,مركز تكلفة,Name of a DocType
+Cost Center Allocation {0} for {1} is already valid from {2},توزيع مركز التكلفة {0} لـ {1} ساري بالفعل اعتبارًا من {2}.
+Cost Center {0} is a group cost center and cannot be used in an allocation,مركز التكلفة {0} مركز تجميعي ولا يمكن استخدامه في التوزيع.
+Cost Center {0} is disabled,مركز التكلفة {0} معطّل.
+Costing Dashboard,لوحة متابعة التكاليف
+Create your first {0} to get started.,أنشئ أول {0} للبدأ
+Created by Scheduler,أنشأه مجدول المهام
+Credit Manager,مدير الائتمان
+Current Password,كلمة المرور الحالية
+Customer,عميل,Name of a DocType
+Customer Group,مجموعة عملاء,Name of a DocType
+Customer Group is mandatory to merge invoices based on Customer Group,يجب تحديد مجموعة العملاء لدمج الفواتير حسب المجموعة.
+Customer {0} is not enrolled in a Loyalty Program,العميل {0} غير مسجّل في برنامج ولاء.
+Daily time to send,وقت الإرسال اليومي
+Day Book,دفتر اليومية
+"Delete Leads, Addresses and Contacts",حذف العملاء المحتملين والعناوين وجهات الاتصال
+Delivery Note,إذن تسليم,Name of a DocType
+Design,التصميم
+Design File,ملف التصميم
+Design Name,اسم التصميم
+Design Quantity,كمية التصميم
+Design View,عرض التصميم
+Discount applied in the reference document currency.,يُطبّق الخصم بعملة المستند المرجعي.
+Dunning Letter Text of Dunning Type {0} could not be rendered: {1},تعذّر إظهار نص خطاب المطالبة بالسداد للنوع {0}: {1}
+Dunning {0} has already been settled through Dunning {1}.,سُوّيت مطالبة السداد {0} بالفعل من خلال المطالبة {1}.
+Email users for progress updates,مراسلة المستخدمين لطلب تحديثات التقدم
+Employee,موظف,Name of a DocType
+Employee Advance,سلفة موظف,Name of a DocType
+Employee Checkin,تسجيل دخول أو خروج الموظف,Name of a DocType
+Employee Document,مستند الموظف
+Employee Document,مستند الموظف,Name of a DocType
+Employee Document Type,نوع مستند الموظف
+Employee Document Type,نوع مستند الموظف,Name of a DocType
+Employee Grievance,تظلّم موظف,Name of a DocType
+Employee Group,مجموعة موظفين,Name of a DocType
+Employee Hours Utilization,استغلال ساعات عمل الموظف
+Employee Onboarding,تهيئة موظف جديد,Name of a DocType
+Employee Profile Section,قسم ملف الموظف
+Employee Profile Section,قسم ملف الموظف,Name of a DocType
+Employee Referral,إحالة مرشح من موظف,Name of a DocType
+Employee Separation,إنهاء خدمة موظف,Name of a DocType
+Employees on leave this month,الموظفون في إجازة هذا الشهر
+Employees on leave today,الموظفون في إجازة اليوم
+Enter your email address and we'll send you a link to reset your password.,أدخل عنوان بريدك الإلكتروني، وسنرسل لك رابطًا لإعادة تعيين كلمة المرور.
+Exchange Journal Mismatch,عدم تطابق قيد فروق العملة
+Exchange journal {0} could not be matched to reconciliation journal {1}.,تعذّرت مطابقة قيد فروق العملة {0} مع قيد التسوية {1}.
+Exchange rate from {0} to {1} on {2} not found. Create a {3} record and run the report again.,سعر الصرف من {0} إلى {1} بتاريخ {2} غير موجود. أنشئ سجل {3} ثم شغّل التقرير مرة أخرى.
+Exchange Rate Missing,سعر الصرف مفقود
+Exclude from BOM,استبعاد من قائمة المواد
+Expected End date,تاريخ الانتهاء المتوقع
+Expected Start date,تاريخ البدء المتوقع
+Expense Claim,مطالبة بمصروفات,Name of a DocType
+export_records,سجلات التصدير
+Failed to send reset link,تعذّر إرسال رابط إعادة التعيين
+Failed to update password,تعذّر تحديث كلمة المرور
+file_type,نوع الملف
+Finished on plan,اكتمل حسب الخطة
+Finished {0} days ahead of plan,اكتمل قبل الموعد المخطط بـ {0} أيام
+First email,البريد الإلكتروني الأول
+Frequency to collect progress,دورية جمع تحديثات التقدم
+Frequently Bought HTML,عرض HTML للأصناف الأكثر شراءً
+From time,من الساعة
+GL Balance (Account Currency),رصيد دفتر الأستاذ العام (بعملة الحساب)
+GL Entry,قيد دفتر الأستاذ العام,Name of a DocType
+Gross margin,هامش الربح الإجمالي
+Hiring Pipeline,مسار التوظيف
+Holidays in this month,العطلات الرسمية هذا الشهر
+How far along your open projects are.,نسبة تقدّم المشاريع المفتوحة.
+How long your customers' unpaid invoices have been due.,مدة تأخّر فواتير العملاء غير المسددة.
+How long your open work orders have been waiting.,مدة انتظار أوامر التشغيل المفتوحة.
+How long your unpaid supplier bills have been due.,مدة تأخّر فواتير الموردين غير المسددة.
+How long your workstations were down last month.,إجمالي مدة توقّف محطات العمل الشهر الماضي.
+How many inspections you run each month.,عدد عمليات الفحص التي تُجريها شهريًا.
+How many of your inspections pass or fail.,عدد عمليات الفحص الناجحة وغير الناجحة.
+How many opportunities each territory brings in.,عدد فرص البيع التي تأتي من كل منطقة.
+"How much money sits in your bank accounts, month by month.",أرصدة حساباتك البنكية شهرًا بشهر.
+How much you order from suppliers each month.,حجم طلباتك من الموردين شهريًا.
+How much you produce each month.,حجم الإنتاج شهريًا.
+How much your customers order each month.,حجم طلبات العملاء شهريًا.
+Income Account is required to collect dunning fees or interest.,يجب تحديد حساب إيرادات لتحصيل رسوم المطالبة بالسداد أو فوائدها.
+Inter Company Purchase Invoice,فاتورة مشتريات بين الشركات
+Internal Purchase Invoice,فاتورة مشتريات داخلية
+Invalid Accounts,حسابات غير صالحة
+Invalid Cashier,أمين صندوق غير صالح
+Invalid Clearance Date,تاريخ التسوية غير صالح
+Invalid company address filter,مرشّح عنوان الشركة غير صالح
+Invalid Party,طرف غير صالح
+Invalid Party Type,نوع طرف غير صالح
+Invalid Transaction Type,نوع معاملة غير صالح
+Invalid Voucher,مستند قيد غير صالح
+Invite your team,ادعُ فريقك
+Invoice Discounting,تمويل الفواتير بالخصم,Name of a DocType
+Invoices {0} of this POS session are not in this POS Closing Entry. Create the POS Closing Entry again to include them.,الفواتير {0} التابعة لجلسة نقطة البيع غير مدرجة في قيد الإقفال هذا. أنشئ قيد إقفال نقطة البيع من جديد لتضمينها.
+Inward Order Summary,ملخص أوامر التصنيع الواردة
+Is Assembly,تجميعة
+Is Rate of Depreciation Entered,هل أُدخل معدل الإهلاك؟
+Item,صنف,Name of a DocType
+Item Group for New Items,مجموعة الأصناف الجديدة
+Item group of the items created from design parts.,مجموعة الأصناف التي تُنشأ من أجزاء التصميم.
+Item Tax Row {0}: Account {1} is a group account,ضريبة الصنف، الصف {0}: الحساب {1} حساب تجميعي.
+Item {0} is already a component of Product Bundle {1}; nested bundles are not supported.,الصنف {0} مكوّن بالفعل في حزمة المنتجات {1}. لا يمكن إضافة حزمة داخل حزمة أخرى.
+Item-wise Annual Sales,المبيعات السنوية حسب الصنف
+Items To Be Delivered,الأصناف المطلوب تسليمها
+Items you're about to run short of.,الأصناف التي أوشكت على النفاد.
+Job Card,بطاقة تشغيل,Name of a DocType
+Job Offer Component,بند في عرض العمل
+Job Offer Component,بند في عرض العمل,Name of a DocType
+Journal Entries are already created for Supplier {0},أُنشئت بالفعل قيود يومية للمورد {0}.
+Journal Entry,قيد يومية,Name of a DocType
+K,ألف,Number system
+Labour,العمالة
+Landed Cost Voucher,مستند التكاليف الإضافية على المخزون,Name of a DocType
+Last YouTube Update,آخر تحديث من يوتيوب
+Leave Allocation,تخصيص رصيد إجازة,Name of a DocType
+Leave Application,طلب إجازة,Name of a DocType
+Leave Block List,قائمة فترات حظر الإجازات,Name of a DocType
+Leave Encashment,صرف مقابل رصيد الإجازات,Name of a DocType
+Leave Ledger Entry,قيد دفتر الإجازات,Name of a DocType
+Location-wise Asset Value,قيمة الأصول حسب الموقع
+Lost On,تاريخ الخسارة
+Loyalty Points can be redeemed in a Payment Request only for Shopping Cart orders,يمكن استبدال نقاط الولاء في طلب الدفع لطلبات سلة التسوق فقط.
+Loyalty Points to redeem must be greater than 0.,يجب أن يكون عدد نقاط الولاء المطلوب استبدالها أكبر من 0.
+M,مليون,Number system
+Made from Stock Valuation Comparison,أُنشئ من مقارنة تقييم المخزون
+Make Payment,إجراء دفعة
+Material Request,طلب مواد,Name of a DocType
+Material Request Analysis,تحليل طلبات المواد
+"Merging is only possible if following properties are same in both records. Is Group, Root Type, Company, Account Currency and, for ledger accounts, Account Type",يشترط الدمج تطابق خصائص السجلين: هل الحساب تجميعي، ونوع الجذر، والشركة، وعملة الحساب، وكذلك نوع الحساب إذا كان حساب دفتر أستاذ.
+"Method '{0}' must be registered in the {1} hook, whitelisted and permit GET requests.",يجب تسجيل الدالة '{0}' في نقطة الربط {1} والسماح باستدعائها عبر API وقبول طلبات GET.
+Method {0} is not registered in the {1} hook,الدالة {0} غير مسجّلة في نقطة الربط {1}.
+Missing Account Types,أنواع حسابات مفقودة
+Missing Design Name,اسم التصميم مطلوب
+Missing Invoices,فواتير مفقودة
+Missing POS Fields,حقول نقطة البيع المطلوبة غير مكتملة
+Mobile Created At,تاريخ الإنشاء من الجوال
+Mobile Latitude Longitude,إحداثيات الجوال
+Mobile UUID,المعرف الفريد للجوال
+Mode of Payment {0} is not allowed in POS Profile {1}.,طريقة الدفع {0} غير مسموح بها في ملف نقطة البيع {1}.
+My Settings,الإعدادات
+Net change from Asset Value Adjustments,صافي التغير الناتج من تسويات قيمة الأصول
+Net Change in Other Balance Sheet Accounts,صافي التغير في حسابات الميزانية العمومية الأخرى
+New Customer,عميل جديد
+New Item,صنف جديد
+New Journal Entry,قيد يومية جديد
+New leads coming in each week.,العملاء المحتملون الجدد كل أسبوع.
+New opportunities coming in each week.,فرص البيع الجديدة كل أسبوع.
+New passwords do not match,كلمتا المرور الجديدتان غير متطابقتين
+No login methods are available. Please contact your administrator.,لا توجد طريقة تسجيل دخول متاحة. تواصل مع مسؤول النظام.
+No {0} created,لم يتم إنشاء أي {0}
+Node,عقدة
+Node of the assembly this part goes into. 0 means the finished good.,عقدة التجميعة التي يدخل فيها هذا الجزء. يشير 0 إلى المنتج التام.
+Node of the design part. 0 means the finished good.,عقدة الجزء في التصميم. يشير 0 إلى المنتج التام.
+null,فارغ
+Number of days after the invoice due date before canceling the subscription or marking it as unpaid,عدد الأيام بعد تاريخ استحقاق الفاتورة التي يجب انتظارها قبل إلغاء الاشتراك أو اعتباره غير مسدد.
+Only a POS Closing Entry with status Failed can be retried,يمكن إعادة المحاولة فقط لقيد إقفال نقطة بيع حالته «فشل».
+Only a submitted Quotation can be set as Lost.,يمكن وضع علامة «خاسر» على عروض الأسعار المعتمدة فقط.
+Only {0} Loyalty Points of Customer {1} are free. The other points are used in open Shopping Cart orders.,المتاح للعميل {1} هو {0} نقطة ولاء فقط. النقاط الأخرى مستخدمة في طلبات سلة التسوق المفتوحة.
+Open ToDos,المهام المفتوحة
+Operation Name,اسم العملية
+Operation of the routing that uses this material.,العملية التي تستخدم هذه المادة ضمن مسار التصنيع.
+Operation Time (Minutes),مدة العملية (بالدقائق)
+Operations completed on your work orders each quarter.,العمليات المكتملة ضمن أوامر التشغيل في كل ربع سنة.
+Opportunities via Campaigns,فرص البيع الناتجة من الحملات
+Opportunity,فرصة بيع,Name of a DocType
+Opportunity Lost Reason,سبب خسارة الفرصة,Name of a DocType
+Opportunity Trends,اتجاهات فرص البيع
+Orders to Bill,أوامر بانتظار إصدار الفواتير
+Orders to Deliver,أوامر بانتظار التسليم
+Output Node,عقدة المخرجات
+Output of Operation ID,معرّف العملية المنتجة للمخرجات
+Output Quantity,كمية المخرجات
+Overdue Limit,حد المتأخرات
+Overdue Sales Invoices,فواتير المبيعات المتأخرة
+Overlapping Slabs,شرائح متداخلة
+Overtime Slip,كشف ساعات العمل الإضافي,Name of a DocType
+Overtime Type,نوع العمل الإضافي,Name of a DocType
+Overview Dashboard,لوحة النظرة العامة
+Parent Node,العقدة الأصل
+Part Node,عقدة الجزء
+Part number of the top assembly in the design file.,رقم الجزء للتجميعة الرئيسية في ملف التصميم.
+Party Specific Items HTML,عرض HTML للأصناف الخاصة بالطرف
+Party Type {0} is not valid for {1} {2},نوع الطرف {0} غير صالح لـ {1} {2}.
+Password reset link has been sent to your email.,أُرسل رابط إعادة تعيين كلمة المرور إلى بريدك الإلكتروني.
+Payment amount must be greater than 0.,يجب أن يكون مبلغ الدفع أكبر من 0.
+Payment Details,تفاصيل المدفوعات
+Payment Entry,قيد دفع,Name of a DocType
+Payment Ledger Balance (Account Currency),رصيد دفتر المدفوعات (بعملة الحساب)
+Payment Ledger Entry,قيد دفتر المدفوعات,Name of a DocType
+Payment Order,أمر دفع,Name of a DocType
+Payment Request,طلب دفع,Name of a DocType
+Payment Term,شرط دفع,Name of a DocType
+Payment Term Discount,خصم شرط الدفع
+Payment Term Discounts Calculated,تم احتساب خصومات شروط الدفع
+Payments Made,المدفوعات الصادرة
+Payments Received,المدفوعات الواردة
+Payroll Correction,تصحيح الرواتب,Name of a DocType
+Payroll Entry,قيد الرواتب,Name of a DocType
+Period Closing Voucher {0} has already been processed,تمت بالفعل معالجة مستند إقفال الفترة {0}.
+Period Closing Voucher {0} has GL Entry Processing Status {1}. Complete or cancel it before closing the next period.,حالة معالجة قيود دفتر الأستاذ لمستند إقفال الفترة {0} هي {1}. أكمل معالجته أو ألغِه قبل إقفال الفترة التالية.
+Period Closing Voucher {0} must be submitted before processing,يجب اعتماد مستند إقفال الفترة {0} قبل معالجته.
+Placements in Model,مواضع الأجزاء في النموذج
+Please add accounts for the following Account Types: {0},أضف حسابات لأنواع الحسابات التالية: {0}
+Please enter a valid email address,أدخل عنوان بريد إلكتروني صالحًا
+Please enter Account Name for every row in the uploaded template,أدخل اسم الحساب لكل صف في القالب المرفوع.
+Please enter your email address,أدخل عنوان بريدك الإلكتروني
+Please fill all fields,أكمل جميع الحقول
+Please save the document before creating or updating the Print Format.,احفظ المستند قبل إنشاء تنسيق الطباعة أو تحديثه.
+Please set {0} in Company {1},اضبط {0} في إعدادات الشركة {1}.
+portal_users,مستخدمو البوابة
+POS Invoice,فاتورة نقطة بيع,Name of a DocType
+"Posting date and time must be on the same day as, and at or after, the start of POS Opening Entry {0}: {1}.",يجب أن يكون تاريخ الترحيل في نفس يوم بدء قيد فتح نقطة البيع {0}، وأن يساوي وقتُه وقتَ البدء أو يأتي بعده: {1}.
+Previous Depreciation Schedule,جدول الإهلاك السابق
+Previous period is not closed. Close the period from {0} first.,الفترة السابقة غير مقفلة. أقفل أولًا الفترة التي تبدأ في {0}.
+Previous Revision,المراجعة السابقة
+Pricing Rule Removed,تمت إزالة قاعدة التسعير.
+Print Format Conflict,تعارض في تنسيق الطباعة
+Print Format Creation,إنشاء تنسيق طباعة
+Print Format {0} already exists and could not be identified as generated by this template. Rename the existing Print Format before continuing.,تنسيق الطباعة {0} موجود بالفعل، وتعذّر التأكد من أنه أُنشئ من هذا القالب. غيّر اسم التنسيق الموجود قبل المتابعة.
+Process Period Closing Voucher must be submitted before processing,يجب اعتماد مستند معالجة إقفال الفترة قبل معالجته.
+Produce Item per Operation,إنتاج صنف لكل عملية
+Production Plan,خطة الإنتاج,Name of a DocType
+Progress updates,تحديثات التقدم
+Purchase Invoice,فاتورة مشتريات,Name of a DocType
+Purchase Order,أمر شراء,Name of a DocType
+Purchase Receipt,إذن استلام مشتريات,Name of a DocType
+Purchases Billed,المشتريات المفوترة
+Purchases to Bill,مشتريات بانتظار الفوترة
+Purchases to Receive,مشتريات بانتظار الاستلام
+Quantity from the design file.,الكمية المستوردة من ملف التصميم.
+Quotation,عرض سعر,Name of a DocType
+Raw Materials To Be Received,المواد الخام المطلوب استلامها
+Rebuild Bins,إعادة بناء سجلات أرصدة الأصناف في المخازن
+Repost Item Valuation,إعادة احتساب تقييم الأصناف,Name of a DocType
+Request for Quotation,طلب عرض سعر,Name of a DocType
+Reset Desktop Layout,إعادة ضبط تخطيط الشاشة الرئيسية
+Return Against Packed Item,مرتجع لصنف ضمن عبوة
+Returned exchange rate must be a positive finite number.,يجب أن يكون سعر الصرف المُعاد عددًا موجبًا ومحدودًا.
+Revision,مراجعة
+Revisions,المراجعات
+Role Allowed to Close Books & Make Changes to Closed Periods,الدور المسموح له بإقفال الدفاتر وتعديل الفترات المقفلة
+Routing,مسار التصنيع,Name of a DocType
+Row #{0}: Asset {1} cannot be sold before its last depreciation entry dated {2},الصف رقم {0}: لا يمكن بيع الأصل {1} قبل تاريخ أحدث قيد إهلاك له، وهو {2}.
+Row #{0}: Asset {1} is already added in another row,الصف رقم {0}: الأصل {1} مضاف بالفعل في صف آخر.
+Row #{0}: Asset {1} is not an asset of Item {2} in Company {3},الصف رقم {0}: الأصل {1} غير مرتبط بالصنف {2} لدى الشركة {3}.
+Row #{0}: Asset {1} must be submitted,الصف رقم {0}: يجب اعتماد الأصل {1}.
+Row #{0}: Customer {1} of POS Invoice {2} is not in Customer Group {3},الصف رقم {0}: العميل {1} لفاتورة نقطة البيع {2} لا ينتمي إلى مجموعة العملاء {3}.
+Row #{0}: Due Date must match the {1}.,الصف رقم {0}: يجب أن يتطابق تاريخ الاستحقاق مع {1}.
+Row #{0}: Dunning charges must have a negative deduction amount.,الصف رقم {0}: يجب أن يكون مبلغ الخصم لرسوم المطالبة بالسداد سالبًا.
+Row #{0}: Dunning charges must use the income account {1} configured on Dunning {2}.,الصف رقم {0}: يجب تسجيل رسوم المطالبة بالسداد في حساب الإيرادات {1} المحدد في المطالبة {2}.
+Row #{0}: Dunning charges require a Receive payment from a Customer.,الصف رقم {0}: تتطلب رسوم المطالبة بالسداد تسجيل دفعة واردة من عميل.
+Row #{0}: Dunning {1} belongs to a different company.,الصف رقم {0}: مطالبة السداد {1} تخص شركة أخرى.
+Row #{0}: Dunning {1} belongs to a different customer.,الصف رقم {0}: مطالبة السداد {1} تخص عميلًا آخر.
+Row #{0}: Dunning {1} must be submitted.,الصف رقم {0}: يجب اعتماد مطالبة السداد {1}.
+Row #{0}: Mode of Payment {1} is added more than once,الصف رقم {0}: أُضيفت طريقة الدفع {1} أكثر من مرة.
+Row #{0}: Opening Amount for {1} cannot be negative,الصف رقم {0}: لا يمكن أن يكون المبلغ الافتتاحي لـ {1} سالبًا.
+Row #{0}: Outstanding must be positive and cannot exceed the unpaid invoice or installment amount.,الصف رقم {0}: يجب أن يكون المبلغ المستحق موجبًا وألا يتجاوز قيمة الفاتورة أو القسط غير المسدد.
+Row #{0}: Payment must be overdue on the Dunning Posting Date.,الصف رقم {0}: يجب أن تكون الدفعة متأخرة عن موعدها في تاريخ ترحيل مطالبة السداد.
+Row #{0}: Payment Schedule must belong to the selected Sales Invoice.,الصف رقم {0}: يجب أن يتبع جدول الدفع فاتورة المبيعات المحددة.
+Row #{0}: Percentage (%) for Cost Center {1} must be greater than 0,الصف رقم {0}: يجب أن تكون النسبة المئوية (%) لمركز التكلفة {1} أكبر من 0.
+"Row #{0}: Select an accessible, submitted Sales Invoice.",الصف رقم {0}: اختر فاتورة مبيعات معتمدة ولديك صلاحية الوصول إليها.
+Row #{0}: {1} is already a member of this team.,الصف رقم {0}: العضو {1} موجود بالفعل في هذا الفريق.
+Salary Component,مكوّن الراتب,Name of a DocType
+Salary Slip,قسيمة راتب,Name of a DocType
+Salary Structure,هيكل الراتب,Name of a DocType
+Salary Structure Assignment,تعيين هيكل الراتب,Name of a DocType
+Salary Withholding,حجز مبلغ من الراتب,Name of a DocType
+Sales Invoice,فاتورة مبيعات,Name of a DocType
+Sales Invoiced,المبيعات المفوترة
+Sales Order,أمر بيع,Name of a DocType
+Sales orders still waiting to be delivered or billed.,أوامر البيع التي ما زالت بانتظار التسليم أو الفوترة.
+Sales Partner,شريك مبيعات,Name of a DocType
+Sales Person,مندوب مبيعات,Name of a DocType
+Sales Person {0} is repeated in the sales team.,مندوب المبيعات {0} مكرّر في فريق المبيعات.
+Sales Persons,مندوبين المبيعات
+sales_team,فريق المبيعات
+Second email,البريد الإلكتروني الثاني
+Send Reset Link,إرسال رابط إعادة التعيين
+Serial and Batch Bundle,حزمة الأرقام التسلسلية والتشغيلات,Name of a DocType
+Serial No,رقم تسلسلي,Name of a DocType
+Shift Assignment,تعيين وردية,Name of a DocType
+Shift Assignment Tool,أداة تعيين الورديات,Name of a DocType
+Shift Location,موقع الوردية,Name of a DocType
+Shift Request,طلب وردية,Name of a DocType
+Shift Schedule,جدول الورديات,Name of a DocType
+Shift Schedule Assignment,تعيين جدول الورديات,Name of a DocType
+Shift Type,نوع الوردية,Name of a DocType
+Skip Unchanged Entries,تخطّي القيود غير المعدّلة
+Stock Closing Balance,الرصيد الختامي للمخزون,Name of a DocType
+Stock Closing Entry,قيد إقفال المخزون,Name of a DocType
+Stock Entry,حركة مخزون,Name of a DocType
+Stock Ledger Entry,قيد دفتر المخزون,Name of a DocType
+Stock Reconciliation,تسوية المخزون,Name of a DocType
+Stock Reservation Entry,قيد حجز المخزون,Name of a DocType
+Subcontracting BOM,قائمة مواد التصنيع من الباطن,Name of a DocType
+Subcontracting Inward Order,أمر تصنيع وارد من متعاقد,Name of a DocType
+Subcontracting Order,أمر تصنيع من الباطن,Name of a DocType
+Subcontracting Order Cost,تكلفة أمر التصنيع من الباطن
+Subcontracting Receipt,إذن استلام تصنيع من الباطن,Name of a DocType
+Superseded,مستبدَل
+Superseded By,استُبدل بـ
+Supplier,مورد,Name of a DocType
+Supplier Group,مجموعة موردين,Name of a DocType
+Supplier Quotation,عرض سعر المورد,Name of a DocType
+supplier_numbers,أرقام الموردين
+Support issues opened each month.,طلبات الدعم التي فُتحت كل شهر.
+T,تريليون,Number system
+Territory Wise Opportunity Count,عدد فرص البيع حسب المنطقة
+The BOM of the finished good gets its operations from this routing.,تأخذ قائمة مواد المنتج التام عملياتها من مسار التصنيع هذا.
+The finished good row that takes all of this cost,صف المنتج التام الذي يتحمّل كامل هذه التكلفة
+The opportunities you win each month.,فرص البيع التي كسبتها كل شهر.
+"The planned cost of an item, to compare with what it actually cost.",التكلفة المخططة للصنف لمقارنتها بتكلفته الفعلية.
+The projects you finish each month.,المشاريع التي تُكملها شهريًا.
+The stock that has sat longest in your warehouses.,المخزون الذي بقي أطول مدة في مخازنك.
+The Subcontracting Order additional cost row this cost is a share of,صف التكلفة الإضافية في أمر التصنيع من الباطن الذي خُصّص منه هذا النصيب
+The value of opportunities you win in each territory.,قيمة فرص البيع التي كسبتها في كل منطقة.
+This item comes from BOM {0} and cannot be changed.,هذا الصنف مأخوذ من قائمة المواد {0} ولا يمكن تغييره.
+To time,إلى الساعة
+Top Suppliers,أبرز الموردين
+Total Billable amount (via Timesheet),إجمالي المبلغ القابل للفوترة (من كشف ساعات العمل)
+Total Billed amount (via Sales Invoice),إجمالي المبلغ المفوتر (من فاتورة المبيعات)
+Total Sales amount (via Sales Order),إجمالي مبلغ المبيعات (من أمر البيع)
+Tracks only,للمتابعة فقط
+Use the item as a raw material without its own BOM.,استخدم الصنف مادةً خامًا من دون قائمة مواد خاصة به.
+Used In,يُستخدم في
+Value Adjustment Amount,مبلغ تسوية القيمة
+Valued batch by batch,يُقيَّم حسب كل تشغيلة
+Warns on orders,يعرض تنبيهًا عند الطلب
+Weekly time to send,وقت الإرسال الأسبوعي
+What you bill your customers each month.,قيمة ما تفوتره للعملاء شهريًا.
+What you deliver to your customers each month.,ما تسلّمه للعملاء شهريًا.
+What you receive from suppliers each month.,ما تستلمه من الموردين شهريًا.
+What you send out for subcontracting each month.,ما ترسله للتصنيع من الباطن شهريًا.
+"What your assets are worth, by category.",قيمة الأصول حسب الفئة.
+"What your assets are worth, by location.",قيمة الأصول حسب الموقع.
+"What your assets are worth, year by year.",قيمة الأصول سنةً بسنة.
+What your stock is worth in each warehouse.,قيمة المخزون في كل مخزن.
+"What your stock is worth, by item group.",قيمة المخزون حسب مجموعة الأصناف.
+What your suppliers bill you each month.,قيمة فواتير الموردين شهريًا.
+What your work orders planned against what they produced.,الإنتاج المخطط مقارنةً بالإنتاج الفعلي لأوامر التشغيل.
+When spending goes over,عند تجاوز الإنفاق الحد المحدد
+Where your leads come from.,مصادر العملاء المحتملين.
+"Where your purchase orders stand: to receive, to bill, or done.",حالة أوامر الشراء: بانتظار الاستلام أو الفوترة أو مكتملة.
+Which campaigns bring in your opportunities.,الحملات التي جلبت فرص البيع.
+Work Order,أمر تشغيل,Name of a DocType
+Work Orders include this loss,تتضمن أوامر التشغيل هذه الخسارة
+Workstation,محطة عمل,Name of a DocType
+You cannot read the design file {0}.,تعذّر قراءة ملف التصميم {0}.
+Your best-selling items over the year.,الأصناف الأكثر مبيعًا خلال السنة.
+Your budgets against what you actually spent.,الميزانيات المعتمدة مقارنةً بالإنفاق الفعلي.
+"Your customers, ranked by what you deliver to them.",ترتيب العملاء حسب حجم ما تسلّمه إليهم.
+"Your income and expenses over the year, and what's left as profit.",الإيرادات والمصروفات خلال السنة وصافي الربح.
+"Your job cards each month, by status.",بطاقات التشغيل شهريًا حسب الحالة.
+"Your material requests by status, from pending to ordered.",طلبات المواد حسب الحالة، من المعلّقة إلى ما تم طلبه.
+Your password has been updated.,تم تحديث كلمة مرورك.
+"Your suppliers, ranked by what they deliver to you.",ترتيب الموردين حسب حجم ما يسلّمونه إليك.
+"Your work orders by status, from planned to completed.",أوامر التشغيل حسب الحالة، من المخططة إلى المكتملة.
+"{0} from {1} batches, each at its own value per unit: {2} in total.",الكمية {0} من {1} تشغيلات، لكل منها معدل تقييم مستقل. الإجمالي: {2}.
+{0} {1} is not linked to Customer {2},المستند {0} {1} غير مرتبط بالعميل {2}.
+{0}: placement {1} of {2},{0}: الموضع {1} من {2}
