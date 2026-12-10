@@ -95,7 +95,9 @@ app_license = "gpl-3.0"
 # ------------
 
 # before_install = "red_theme.install.before_install"
-# after_install = "red_theme.install.after_install"
+after_install = "red_theme.print_formats.install_print_formats"
+after_migrate = "red_theme.print_formats.install_print_formats"
+after_app_install = "red_theme.print_formats.install_after_erpnext"
 
 # Uninstallation
 # ------------
