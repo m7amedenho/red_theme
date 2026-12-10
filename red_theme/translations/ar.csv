@@ -4714,6 +4714,10 @@ Downtime Reason,سبب وقت التوقف
 Dr,مدين
 Dr/Cr,مدين/دائن
 Draft,مسودة
+Draft,مسودة,Asset
+Draft,مسودة,Cancelled
+Draft,مسودة,Invoice Discounting
+Draft,مسودة,Stock Entry
 Drag,سحب
 Drag & Drop a section here from another tab,قم بسحب وإفلات قسم هنا من علامة تبويب أخرى
 Drag and drop files here or upload from,قم بسحب وإفلات الملفات هنا أو قم بالتحميل من
